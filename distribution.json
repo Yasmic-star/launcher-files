@@ -12,7 +12,7 @@
       "name": "Cantheris SMP (Minecraft 1.20.1)",
       "description": "Cantheris SMP Running Minecraft 1.20.1 (Forge v47.4.10)",
       "icon": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/server-icon.png",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "address": "177.128.246.179:5060",
       "minecraftVersion": "1.20.1",
       "discord": {
@@ -1097,13 +1097,17 @@
           }
         },
         {
-          "id": "team.creative:creativecore:2.12.32@jar",
+          "id": "team.creative:creativecore:2.12.42@jar",
           "name": "CreativeCore",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1158417,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/CreativeCore_FORGE_v2.12.32_mc1.20.1.jar",
-            "MD5": "7aabe100af362d0df92d8ea1dbc2667b"
+            "size": 1144767,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+            "MD5": "d710da2fa2ca49cc560a444de501b5e2"
+          },
+          "required": {
+            "value": true,
+            "def": true
           }
         },
         {
@@ -8034,6 +8038,20 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/shaderpacks/ComplementaryUnbound_r5.8.1.zip",
             "MD5": "0a3553109dbe689a9f76d1aedc8f50c6",
             "path": "shaderpacks/ComplementaryUnbound_r5.8.1.zip"
+          }
+        },
+        {
+          "id": "team.creative:cmdcam:2.2.1@jar",
+          "name": "CMDCam",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 138883,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/CMDCam_FORGE_v2.2.1_mc1.20.1.jar",
+            "MD5": "9dc5fbc922b99f310381ba2ffbae1046"
+          },
+          "required": {
+            "value": true,
+            "def": true
           }
         }
       ]
