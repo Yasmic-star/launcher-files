@@ -12,7 +12,7 @@
       "name": "Cantheris SMP (Minecraft 1.20.1)",
       "description": "Cantheris SMP Running Minecraft 1.20.1 (Forge v47.4.10)",
       "icon": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/server-icon.png",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "address": "177.128.246.179:5060",
       "minecraftVersion": "1.20.1",
       "discord": {
@@ -7393,6 +7393,34 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/zeta-common.toml",
             "MD5": "38b8f978628d549cee47816b1cf5f409",
             "path": "config/zeta-common.toml"
+          }
+        },
+        {
+          "id": "com.sk89q.worldedit:worldedit:7.2.15+6463-5ca4dff@jar",
+          "name": "WorldEdit",
+          "type": "ForgeMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 5825402,
+            "MD5": "bd0e7cff7896348faab92e43300d0639",
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/worldedit-mod-7.2.15.jar"
+          }
+        },
+        {
+          "id": "net.mcreator:csmp:1.0.0@jar",
+          "name": "CSMP",
+          "type": "ForgeMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 2019978,
+            "MD5": "839ad23cf214407e193c8cbcfee560fb",
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/CSMP%201.0.0.jar"
           }
         }
       ]
