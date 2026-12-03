@@ -12,7 +12,7 @@
       "name": "Cantheris SMP (Minecraft 1.20.1)",
       "description": "Cantheris SMP Running Minecraft 1.20.1 (Forge v47.4.10)",
       "icon": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/server-icon.png",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "address": "177.128.246.179:5060",
       "minecraftVersion": "1.20.1",
       "discord": {
@@ -7421,6 +7421,48 @@
             "size": 2019978,
             "MD5": "839ad23cf214407e193c8cbcfee560fb",
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/CSMP%201.0.0.jar"
+          }
+        },
+        {
+          "id": "generated.forgemod:connector:1.0.0-beta.47+1.20.1@jar",
+          "name": "Connector",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 5043863,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/Connector-1.0.0-beta.47%2B1.20.1.jar",
+            "MD5": "3a52384e15ed1ccb779a328e9aa3028c"
+          },
+          "required": {
+            "value": true,
+            "def": true
+          }
+        },
+        {
+          "id": "net.fabricmc.fabric.impl.sinytra:fabric_api:0.92.6+1.11.14+1.20.1@jar",
+          "name": "Forgified Fabric API",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3065813,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/fabric-api-0.92.6%2B1.11.14%2B1.20.1.jar",
+            "MD5": "2859d401e221e94acf0b48c5f7efa50b"
+          },
+          "required": {
+            "value": true,
+            "def": true
+          }
+        },
+        {
+          "id": "generated.forgemod:axiom:5.1.1-for-MC1.20.1@jar",
+          "name": "Axiom",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 42690630,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/optionaloff/Axiom-5.1.1-for-MC1.20.1.jar",
+            "MD5": "bbf60bf8cdcad34f699d9e85b0bc414f"
+          },
+          "required": {
+            "value": false,
+            "def": false
           }
         }
       ]
