@@ -12,7 +12,7 @@
       "name": "Cantheris SMP (Minecraft 1.20.1)",
       "description": "Cantheris SMP Running Minecraft 1.20.1 (Forge v47.4.10)",
       "icon": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/server-icon.png",
-      "version": "1.0.15",
+      "version": "1.0.16",
       "address": "177.128.246.179:5060",
       "minecraftVersion": "1.20.1",
       "discord": {
@@ -2963,36 +2963,59 @@
           }
         },
         {
-          "id": "accessories.json5",
-          "name": "accessories.json5",
-          "type": "File",
+          "id": "com.sk89q.worldedit:worldedit:7.2.15+6463-5ca4dff@jar",
+          "name": "WorldEdit",
+          "type": "ForgeMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
           "artifact": {
-            "size": 745,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/accessories.json5",
-            "MD5": "18d2065349cab84e6afb148f78846953",
-            "path": "config/accessories.json5"
+            "size": 5825402,
+            "MD5": "bd0e7cff7896348faab92e43300d0639",
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/worldedit-mod-7.2.15.jar"
           }
         },
         {
-          "id": "alexscaves-client.toml",
-          "name": "alexscaves-client.toml",
-          "type": "File",
+          "id": "net.mcreator:csmp:1.0.0@jar",
+          "name": "CSMP",
+          "type": "ForgeMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
           "artifact": {
-            "size": 1900,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/alexscaves-client.toml",
-            "MD5": "74e71cbc05402bd28f07a68bb7d11687",
-            "path": "config/alexscaves-client.toml"
+            "size": 2019978,
+            "MD5": "839ad23cf214407e193c8cbcfee560fb",
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/CSMP%201.0.0.jar"
           }
         },
         {
-          "id": "alexscaves-general.toml",
-          "name": "alexscaves-general.toml",
-          "type": "File",
+          "id": "generated.forgemod:connector:1.0.0-beta.47+1.20.1@jar",
+          "name": "Connector",
+          "type": "ForgeMod",
           "artifact": {
-            "size": 6084,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/alexscaves-general.toml",
-            "MD5": "8c8e7794b876e01d3facffcea3f2e91b",
-            "path": "config/alexscaves-general.toml"
+            "size": 5043863,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/Connector-1.0.0-beta.47%2B1.20.1.jar",
+            "MD5": "3a52384e15ed1ccb779a328e9aa3028c"
+          },
+          "required": {
+            "value": true,
+            "def": true
+          }
+        },
+        {
+          "id": "net.fabricmc.fabric.impl.sinytra:fabric_api:0.92.6+1.11.14+1.20.1@jar",
+          "name": "Forgified Fabric API",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3065813,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/fabric-api-0.92.6%2B1.11.14%2B1.20.1.jar",
+            "MD5": "2859d401e221e94acf0b48c5f7efa50b"
+          },
+          "required": {
+            "value": true,
+            "def": true
           }
         },
         {
@@ -3059,6 +3082,28 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/alexscaves_biome_generation/toxic_caves.json",
             "MD5": "6b2614e0035375fb4a0c74190658db7d",
             "path": "config/alexscaves_biome_generation/toxic_caves.json"
+          }
+        },
+        {
+          "id": "alexscaves-general.toml",
+          "name": "alexscaves-general.toml",
+          "type": "File",
+          "artifact": {
+            "size": 6084,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/alexscaves-general.toml",
+            "MD5": "8c8e7794b876e01d3facffcea3f2e91b",
+            "path": "config/alexscaves-general.toml"
+          }
+        },
+        {
+          "id": "alexsmobs.toml",
+          "name": "alexsmobs.toml",
+          "type": "File",
+          "artifact": {
+            "size": 36192,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/alexsmobs.toml",
+            "MD5": "6b5567e6a3a903e0102c576899a33226",
+            "path": "config/alexsmobs.toml"
           }
         },
         {
@@ -3403,17 +3448,6 @@
           }
         },
         {
-          "id": "flying_fish_spawns.json",
-          "name": "flying_fish_spawns.json",
-          "type": "File",
-          "artifact": {
-            "size": 716,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/alexsmobs/flying_fish_spawns.json",
-            "MD5": "7bf21cd1ccc1499470e52d91402a899f",
-            "path": "config/alexsmobs/flying_fish_spawns.json"
-          }
-        },
-        {
           "id": "fly_spawns.json",
           "name": "fly_spawns.json",
           "type": "File",
@@ -3422,6 +3456,17 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/alexsmobs/fly_spawns.json",
             "MD5": "2c88b50ebef0c2d8cefd7fec53cc1b31",
             "path": "config/alexsmobs/fly_spawns.json"
+          }
+        },
+        {
+          "id": "flying_fish_spawns.json",
+          "name": "flying_fish_spawns.json",
+          "type": "File",
+          "artifact": {
+            "size": 716,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/alexsmobs/flying_fish_spawns.json",
+            "MD5": "7bf21cd1ccc1499470e52d91402a899f",
+            "path": "config/alexsmobs/flying_fish_spawns.json"
           }
         },
         {
@@ -3623,17 +3668,6 @@
           }
         },
         {
-          "id": "mimicube_spawns.json",
-          "name": "mimicube_spawns.json",
-          "type": "File",
-          "artifact": {
-            "size": 365,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/alexsmobs/mimicube_spawns.json",
-            "MD5": "5dfd54d2860bbecb3d63d3a0cbc42752",
-            "path": "config/alexsmobs/mimicube_spawns.json"
-          }
-        },
-        {
           "id": "mimic_octopus_spawns.json",
           "name": "mimic_octopus_spawns.json",
           "type": "File",
@@ -3642,6 +3676,17 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/alexsmobs/mimic_octopus_spawns.json",
             "MD5": "468f301a2a863dc3c56c0dffc967fb73",
             "path": "config/alexsmobs/mimic_octopus_spawns.json"
+          }
+        },
+        {
+          "id": "mimicube_spawns.json",
+          "name": "mimicube_spawns.json",
+          "type": "File",
+          "artifact": {
+            "size": 365,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/alexsmobs/mimicube_spawns.json",
+            "MD5": "5dfd54d2860bbecb3d63d3a0cbc42752",
+            "path": "config/alexsmobs/mimicube_spawns.json"
           }
         },
         {
@@ -4052,17 +4097,6 @@
           }
         },
         {
-          "id": "alexsmobs.toml",
-          "name": "alexsmobs.toml",
-          "type": "File",
-          "artifact": {
-            "size": 36192,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/alexsmobs.toml",
-            "MD5": "6b5567e6a3a903e0102c576899a33226",
-            "path": "config/alexsmobs.toml"
-          }
-        },
-        {
           "id": "alltheleaks.json",
           "name": "alltheleaks.json",
           "type": "File",
@@ -4071,28 +4105,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/alltheleaks.json",
             "MD5": "10e48c24e5974b1e9675000ab490e432",
             "path": "config/alltheleaks.json"
-          }
-        },
-        {
-          "id": "almanac.json5",
-          "name": "almanac.json5",
-          "type": "File",
-          "artifact": {
-            "size": 1499,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/almanac/almanac.json5",
-            "MD5": "528262064bed991d6222e3a6fb28932b",
-            "path": "config/almanac/almanac.json5"
-          }
-        },
-        {
-          "id": "appleskin-client.toml",
-          "name": "appleskin-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 1361,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/appleskin-client.toml",
-            "MD5": "999dd7d912a7eb915c59b1025710ca12",
-            "path": "config/appleskin-client.toml"
           }
         },
         {
@@ -4115,28 +4127,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/architects_palette-common.toml",
             "MD5": "827537cd14de639c26d7ea767e684103",
             "path": "config/architects_palette-common.toml"
-          }
-        },
-        {
-          "id": "client.json5",
-          "name": "client.json5",
-          "type": "File",
-          "artifact": {
-            "size": 551,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/artifacts/client.json5",
-            "MD5": "c421cf24deff6c2774366fa9b6de3020",
-            "path": "config/artifacts/client.json5"
-          }
-        },
-        {
-          "id": "common.json5",
-          "name": "common.json5",
-          "type": "File",
-          "artifact": {
-            "size": 1584,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/artifacts/common.json5",
-            "MD5": "1b1e1f00fbb688a7fa95536ebf7abc6c",
-            "path": "config/artifacts/common.json5"
           }
         },
         {
@@ -4184,14 +4174,36 @@
           }
         },
         {
-          "id": "blueprint-client.toml",
-          "name": "blueprint-client.toml",
+          "id": "mob_spawn.json",
+          "name": "mob_spawn.json",
           "type": "File",
           "artifact": {
-            "size": 903,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/blueprint-client.toml",
-            "MD5": "5f19831833623dfe14d22f7c9727c663",
-            "path": "config/blueprint-client.toml"
+            "size": 62,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/biomeswevegone/mob_spawn.json",
+            "MD5": "dbbf1c39291de3d47bb4d93c9a899076",
+            "path": "config/biomeswevegone/mob_spawn.json"
+          }
+        },
+        {
+          "id": "trades.json",
+          "name": "trades.json",
+          "type": "File",
+          "artifact": {
+            "size": 639,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/biomeswevegone/trades.json",
+            "MD5": "72787d919c96962faa48f4f4ffb78cf8",
+            "path": "config/biomeswevegone/trades.json"
+          }
+        },
+        {
+          "id": "world_generation.json",
+          "name": "world_generation.json",
+          "type": "File",
+          "artifact": {
+            "size": 4159,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/biomeswevegone/world_generation.json",
+            "MD5": "b861e6f2260085d197a740379013755c",
+            "path": "config/biomeswevegone/world_generation.json"
           }
         },
         {
@@ -4203,28 +4215,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/blueprint-common.toml",
             "MD5": "96263bdc056fd70b2ce1b1ec0a113c20",
             "path": "config/blueprint-common.toml"
-          }
-        },
-        {
-          "id": "bocchium-client.toml",
-          "name": "bocchium-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 111,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/bocchium-client.toml",
-            "MD5": "f704db44e447947ae84cd08560ad5277",
-            "path": "config/bocchium-client.toml"
-          }
-        },
-        {
-          "id": "botania-client.toml",
-          "name": "botania-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 2403,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/botania-client.toml",
-            "MD5": "17d67974dec53d48d718ac544e0ff2b1",
-            "path": "config/botania-client.toml"
           }
         },
         {
@@ -4261,14 +4251,14 @@
           }
         },
         {
-          "id": "camera-client.toml",
-          "name": "camera-client.toml",
+          "id": "cataclysm.toml",
+          "name": "cataclysm.toml",
           "type": "File",
           "artifact": {
-            "size": 283,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/camera-client.toml",
-            "MD5": "71956bda8dbc40642cf44ef7e5d881e0",
-            "path": "config/camera-client.toml"
+            "size": 20644,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/cataclysm.toml",
+            "MD5": "600d2ce1995f17bcf85636f2e1f7b58b",
+            "path": "config/cataclysm.toml"
           }
         },
         {
@@ -4360,28 +4350,6 @@
           }
         },
         {
-          "id": "cataclysm.toml",
-          "name": "cataclysm.toml",
-          "type": "File",
-          "artifact": {
-            "size": 20644,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/cataclysm.toml",
-            "MD5": "600d2ce1995f17bcf85636f2e1f7b58b",
-            "path": "config/cataclysm.toml"
-          }
-        },
-        {
-          "id": "cfm-client.toml",
-          "name": "cfm-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 190,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/cfm-client.toml",
-            "MD5": "7fa57b2ec3af27c80b00b56b1fac740b",
-            "path": "config/cfm-client.toml"
-          }
-        },
-        {
           "id": "cfm-common.toml",
           "name": "cfm-common.toml",
           "type": "File",
@@ -4437,17 +4405,6 @@
           }
         },
         {
-          "id": "configured-client.toml",
-          "name": "configured-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 93,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/configured-client.toml",
-            "MD5": "dfbfc8c0a1a8ee34d3e693b27378506e",
-            "path": "config/configured-client.toml"
-          }
-        },
-        {
           "id": "connectivity.json",
           "name": "connectivity.json",
           "type": "File",
@@ -4470,28 +4427,6 @@
           }
         },
         {
-          "id": "constructionwand-client.toml",
-          "name": "constructionwand-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 846,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/constructionwand-client.toml",
-            "MD5": "e939621701651a3a85f9a2a2d5fb6953",
-            "path": "config/constructionwand-client.toml"
-          }
-        },
-        {
-          "id": "announcement_config.json5",
-          "name": "announcement_config.json5",
-          "type": "File",
-          "artifact": {
-            "size": 362,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/corgilib/announcement_config.json5",
-            "MD5": "81d4ada4723136ac63a4a44867f573ec",
-            "path": "config/corgilib/announcement_config.json5"
-          }
-        },
-        {
           "id": "General.toml",
           "name": "General.toml",
           "type": "File",
@@ -4500,17 +4435,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/CoroUtil/General.toml",
             "MD5": "8f9eed7bc02c6d45d54ea813d5ddf1cc",
             "path": "config/CoroUtil/General.toml"
-          }
-        },
-        {
-          "id": "cosmeticarmorreworked-client.toml",
-          "name": "cosmeticarmorreworked-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 1230,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/cosmeticarmorreworked-client.toml",
-            "MD5": "efabbdb6c08be2cbf33d14c8f5d14a27",
-            "path": "config/cosmeticarmorreworked-client.toml"
           }
         },
         {
@@ -4533,17 +4457,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/cpm.json",
             "MD5": "baa9b0dec8d6d3584e8769bfd4b19447",
             "path": "config/cpm.json"
-          }
-        },
-        {
-          "id": "create-client.toml",
-          "name": "create-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 4397,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/create-client.toml",
-            "MD5": "d276f313790d54d07df0fbb1916f6350",
-            "path": "config/create-client.toml"
           }
         },
         {
@@ -4580,28 +4493,6 @@
           }
         },
         {
-          "id": "minecraftED.json5",
-          "name": "minecraftED.json5",
-          "type": "File",
-          "artifact": {
-            "size": 1476,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/cristellib/minecraftED.json5",
-            "MD5": "e8605aa11b4296e023504703e592bd41",
-            "path": "config/cristellib/minecraftED.json5"
-          }
-        },
-        {
-          "id": "minecraftP.json5",
-          "name": "minecraftP.json5",
-          "type": "File",
-          "artifact": {
-            "size": 1752,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/cristellib/minecraftP.json5",
-            "MD5": "1d8b9b72253a97231ff416174c2eb646",
-            "path": "config/cristellib/minecraftP.json5"
-          }
-        },
-        {
           "id": "croptopia_v3.conf",
           "name": "croptopia_v3.conf",
           "type": "File",
@@ -4621,17 +4512,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/cupboard.json",
             "MD5": "bd41141b5a23985af15290e2d3cc3abb",
             "path": "config/cupboard.json"
-          }
-        },
-        {
-          "id": "curios-client.toml",
-          "name": "curios-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 706,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/curios-client.toml",
-            "MD5": "67aaec1814836fed2d3e021c29ef6848",
-            "path": "config/curios-client.toml"
           }
         },
         {
@@ -4657,17 +4537,6 @@
           }
         },
         {
-          "id": "deathcounter-client.toml",
-          "name": "deathcounter-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 260,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/deathcounter-client.toml",
-            "MD5": "3e38aa5c62e385a6980c18f32154e2d4",
-            "path": "config/deathcounter-client.toml"
-          }
-        },
-        {
           "id": "deathcounter-common.toml",
           "name": "deathcounter-common.toml",
           "type": "File",
@@ -4687,17 +4556,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/deltaboxlib.common.conf",
             "MD5": "885b7754cc6eb3539cf4caca5ff597f0",
             "path": "config/deltaboxlib.common.conf"
-          }
-        },
-        {
-          "id": "diet-client.toml",
-          "name": "diet-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 389,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/diet-client.toml",
-            "MD5": "679354bed316d3613f0eb6ffc8c9ad0e",
-            "path": "config/diet-client.toml"
           }
         },
         {
@@ -4745,17 +4603,6 @@
           }
         },
         {
-          "id": "dummmmmmy-client.toml",
-          "name": "dummmmmmy-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 1611,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/dummmmmmy-client.toml",
-            "MD5": "2aece75da5d68193cb7eac100ea67ef2",
-            "path": "config/dummmmmmy-client.toml"
-          }
-        },
-        {
           "id": "dummmmmmy-common.toml",
           "name": "dummmmmmy-common.toml",
           "type": "File",
@@ -4767,14 +4614,14 @@
           }
         },
         {
-          "id": "dynamiclights.cfg",
-          "name": "dynamiclights.cfg",
+          "id": "dynamic_fps.json",
+          "name": "dynamic_fps.json",
           "type": "File",
           "artifact": {
-            "size": 65,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/dynamiclights.cfg",
-            "MD5": "7c36da9e1d8a3a60d125ff8f94f6970c",
-            "path": "config/dynamiclights.cfg"
+            "size": 3,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/dynamic_fps.json",
+            "MD5": "8a80554c91d9fca8acb82f023de02f11",
+            "path": "config/dynamic_fps.json"
           }
         },
         {
@@ -4800,25 +4647,14 @@
           }
         },
         {
-          "id": "dynamic_fps.json",
-          "name": "dynamic_fps.json",
+          "id": "dynamiclights.cfg",
+          "name": "dynamiclights.cfg",
           "type": "File",
           "artifact": {
-            "size": 3,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/dynamic_fps.json",
-            "MD5": "8a80554c91d9fca8acb82f023de02f11",
-            "path": "config/dynamic_fps.json"
-          }
-        },
-        {
-          "id": "dialog_client.cfg",
-          "name": "dialog_client.cfg",
-          "type": "File",
-          "artifact": {
-            "size": 279,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/easy_npc/dialog_client.cfg",
-            "MD5": "4c97865e57ccde0fa33e99921ec0c2a2",
-            "path": "config/easy_npc/dialog_client.cfg"
+            "size": 65,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/dynamiclights.cfg",
+            "MD5": "7c36da9e1d8a3a60d125ff8f94f6970c",
+            "path": "config/dynamiclights.cfg"
           }
         },
         {
@@ -4830,28 +4666,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/easy_npc/dialog_options.cfg",
             "MD5": "9dbafab89bcc6d67c35bb3ba86e7d4bf",
             "path": "config/easy_npc/dialog_options.cfg"
-          }
-        },
-        {
-          "id": "highlight_client.cfg",
-          "name": "highlight_client.cfg",
-          "type": "File",
-          "artifact": {
-            "size": 192,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/easy_npc/highlight_client.cfg",
-            "MD5": "a4a6c51240f7cd4a90d7ee5a7f230124",
-            "path": "config/easy_npc/highlight_client.cfg"
-          }
-        },
-        {
-          "id": "name_tag_client.cfg",
-          "name": "name_tag_client.cfg",
-          "type": "File",
-          "artifact": {
-            "size": 465,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/easy_npc/name_tag_client.cfg",
-            "MD5": "ad005ea673e802b3ae962b9e558bb7c6",
-            "path": "config/easy_npc/name_tag_client.cfg"
           }
         },
         {
@@ -4976,17 +4790,6 @@
           }
         },
         {
-          "id": "humanoid_template.png",
-          "name": "humanoid_template.png",
-          "type": "File",
-          "artifact": {
-            "size": 360,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/easy_npc/skin/humanoid/humanoid_template.png",
-            "MD5": "a39224182358dcbf6615b9faeb732933",
-            "path": "config/easy_npc/skin/humanoid/humanoid_template.png"
-          }
-        },
-        {
           "id": "humanoid_slim_template.png",
           "name": "humanoid_slim_template.png",
           "type": "File",
@@ -4995,6 +4798,17 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png",
             "MD5": "41f831333d68c3a4535adbe574f0511c",
             "path": "config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png"
+          }
+        },
+        {
+          "id": "humanoid_template.png",
+          "name": "humanoid_template.png",
+          "type": "File",
+          "artifact": {
+            "size": 360,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/easy_npc/skin/humanoid/humanoid_template.png",
+            "MD5": "a39224182358dcbf6615b9faeb732933",
+            "path": "config/easy_npc/skin/humanoid/humanoid_template.png"
           }
         },
         {
@@ -5152,17 +4966,6 @@
           }
         },
         {
-          "id": "zombie_template.png",
-          "name": "zombie_template.png",
-          "type": "File",
-          "artifact": {
-            "size": 292,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/easy_npc/skin/zombie/zombie_template.png",
-            "MD5": "a38b0b7043eb7c0e91379628aeed1db2",
-            "path": "config/easy_npc/skin/zombie/zombie_template.png"
-          }
-        },
-        {
           "id": "zombie_villager_template.png",
           "name": "zombie_villager_template.png",
           "type": "File",
@@ -5174,6 +4977,17 @@
           }
         },
         {
+          "id": "zombie_template.png",
+          "name": "zombie_template.png",
+          "type": "File",
+          "artifact": {
+            "size": 292,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/easy_npc/skin/zombie/zombie_template.png",
+            "MD5": "a38b0b7043eb7c0e91379628aeed1db2",
+            "path": "config/easy_npc/skin/zombie/zombie_template.png"
+          }
+        },
+        {
           "id": "spawner_type.cfg",
           "name": "spawner_type.cfg",
           "type": "File",
@@ -5182,17 +4996,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/easy_npc/spawner_type.cfg",
             "MD5": "cd8da21ebe1d960b4528ae6eb31d2240",
             "path": "config/easy_npc/spawner_type.cfg"
-          }
-        },
-        {
-          "id": "speech_bubble_client.cfg",
-          "name": "speech_bubble_client.cfg",
-          "type": "File",
-          "artifact": {
-            "size": 874,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/easy_npc/speech_bubble_client.cfg",
-            "MD5": "bf9596296c861f730ef687492693fe27",
-            "path": "config/easy_npc/speech_bubble_client.cfg"
           }
         },
         {
@@ -5251,14 +5054,14 @@
           }
         },
         {
-          "id": "emojiful-client.toml",
-          "name": "emojiful-client.toml",
+          "id": "emotecraft_emote_map.json",
+          "name": "emotecraft_emote_map.json",
           "type": "File",
           "artifact": {
-            "size": 832,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/emojiful-client.toml",
-            "MD5": "c7a00f29ed2d6f2504f3d9b7e683e1ec",
-            "path": "config/emojiful-client.toml"
+            "size": 117,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/emotecraft_emote_map.json",
+            "MD5": "fdcffe9e7eaa4949ee1d33d613a7c2eb",
+            "path": "config/emotecraft_emote_map.json"
           }
         },
         {
@@ -5270,17 +5073,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/emotecraft.json",
             "MD5": "69f239dffd22a7ad53e6bbc3da08f50d",
             "path": "config/emotecraft.json"
-          }
-        },
-        {
-          "id": "emotecraft_emote_map.json",
-          "name": "emotecraft_emote_map.json",
-          "type": "File",
-          "artifact": {
-            "size": 117,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/emotecraft_emote_map.json",
-            "MD5": "fdcffe9e7eaa4949ee1d33d613a7c2eb",
-            "path": "config/emotecraft_emote_map.json"
           }
         },
         {
@@ -5303,17 +5095,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/entityculling.json",
             "MD5": "4b613a5aed83e0410c9d37c77b480d6a",
             "path": "config/entityculling.json"
-          }
-        },
-        {
-          "id": "exposure-client.toml",
-          "name": "exposure-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 7541,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/exposure-client.toml",
-            "MD5": "8debf999fd21e5f5bd82fdf1eb277487",
-            "path": "config/exposure-client.toml"
           }
         },
         {
@@ -5345,19 +5126,8 @@
           "artifact": {
             "size": 290,
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/fabric/indigo-renderer.properties",
-            "MD5": "a7ac67b60c007352f49282b78784d3d6",
+            "MD5": "189477b15031b0be89127afee74da60b",
             "path": "config/fabric/indigo-renderer.properties"
-          }
-        },
-        {
-          "id": "fairylights-client.toml",
-          "name": "fairylights-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 263,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/fairylights-client.toml",
-            "MD5": "79a7073885784041652e74fc4d02fa10",
-            "path": "config/fairylights-client.toml"
           }
         },
         {
@@ -5369,28 +5139,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/fairylights-common.toml",
             "MD5": "08ad70426c8f1e5bfc91de87f0bb43d7",
             "path": "config/fairylights-common.toml"
-          }
-        },
-        {
-          "id": "fantasy_armor-client.toml",
-          "name": "fantasy_armor-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 78,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/fantasy_armor-client.toml",
-            "MD5": "c1aa86b27ed0748006ac7f64f68d501f",
-            "path": "config/fantasy_armor-client.toml"
-          }
-        },
-        {
-          "id": "farmersdelight-client.toml",
-          "name": "farmersdelight-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 478,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/farmersdelight-client.toml",
-            "MD5": "cd9a64a5389139e573bbfb183153dc70",
-            "path": "config/farmersdelight-client.toml"
           }
         },
         {
@@ -5427,17 +5175,6 @@
           }
         },
         {
-          "id": "flywheel-client.toml",
-          "name": "flywheel-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 623,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/flywheel-client.toml",
-            "MD5": "969c76ee0b091b9bfecb378609e02466",
-            "path": "config/flywheel-client.toml"
-          }
-        },
-        {
           "id": "fml.toml",
           "name": "fml.toml",
           "type": "File",
@@ -5449,17 +5186,6 @@
           }
         },
         {
-          "id": "forbidden_arcanus-client.toml",
-          "name": "forbidden_arcanus-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 384,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/forbidden_arcanus-client.toml",
-            "MD5": "94f452c8d367463d01c3192a68f86cfc",
-            "path": "config/forbidden_arcanus-client.toml"
-          }
-        },
-        {
           "id": "forbidden_arcanus-common.toml",
           "name": "forbidden_arcanus-common.toml",
           "type": "File",
@@ -5468,28 +5194,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/forbidden_arcanus-common.toml",
             "MD5": "4515f9171045d78ff2ac11787be359aa",
             "path": "config/forbidden_arcanus-common.toml"
-          }
-        },
-        {
-          "id": "forge-client.toml",
-          "name": "forge-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 1628,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/forge-client.toml",
-            "MD5": "94d0dcbf248b1ee18bf1266c672327a1",
-            "path": "config/forge-client.toml"
-          }
-        },
-        {
-          "id": "framedblocks-client.toml",
-          "name": "framedblocks-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 5520,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/framedblocks-client.toml",
-            "MD5": "dcbd5521608370ab59407cbaa6643689",
-            "path": "config/framedblocks-client.toml"
           }
         },
         {
@@ -5526,17 +5230,6 @@
           }
         },
         {
-          "id": "graveyard.json5",
-          "name": "graveyard.json5",
-          "type": "File",
-          "artifact": {
-            "size": 13497,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/graveyard/graveyard.json5",
-            "MD5": "3f98612091dc85cfb810dc6fb256d29e",
-            "path": "config/graveyard/graveyard.json5"
-          }
-        },
-        {
           "id": "herbalbrews.toml",
           "name": "herbalbrews.toml",
           "type": "File",
@@ -5545,17 +5238,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/herbalbrews.toml",
             "MD5": "adfac098e789fbbcb66e19fc75de75ee",
             "path": "config/herbalbrews.toml"
-          }
-        },
-        {
-          "id": "Hexerei-client.toml",
-          "name": "Hexerei-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 1095,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/Hexerei-client.toml",
-            "MD5": "e64d7a63e22130605b3add132b35fdf6",
-            "path": "config/Hexerei-client.toml"
           }
         },
         {
@@ -5570,17 +5252,6 @@
           }
         },
         {
-          "id": "hiddennames-client.toml",
-          "name": "hiddennames-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 211,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/hiddennames-client.toml",
-            "MD5": "347da050da079e667f7c5be56346c799",
-            "path": "config/hiddennames-client.toml"
-          }
-        },
-        {
           "id": "ias.json",
           "name": "ias.json",
           "type": "File",
@@ -5589,17 +5260,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/ias.json",
             "MD5": "18530ad1e8fd4289f0858139ee521284",
             "path": "config/ias.json"
-          }
-        },
-        {
-          "id": "ichunutil-client.toml",
-          "name": "ichunutil-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 674,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/ichunutil/ichunutil-client.toml",
-            "MD5": "ec30e15f26add8b6e63f42dd63203e31",
-            "path": "config/ichunutil/ichunutil-client.toml"
           }
         },
         {
@@ -5619,7 +5279,7 @@
           "type": "File",
           "artifact": {
             "size": 2029,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/ichunutil/themes/blue&black.json",
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/ichunutil/themes/blue%26black.json",
             "MD5": "47bb4f331497aafed30d7711ffb1b88e",
             "path": "config/ichunutil/themes/blue&black.json"
           }
@@ -5630,7 +5290,7 @@
           "type": "File",
           "artifact": {
             "size": 2033,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/ichunutil/themes/blue&orange.json",
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/ichunutil/themes/blue%26orange.json",
             "MD5": "1939bf77f7fa5e01b4d11d3734b2afd2",
             "path": "config/ichunutil/themes/blue&orange.json"
           }
@@ -5663,7 +5323,7 @@
           "type": "File",
           "artifact": {
             "size": 2001,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/ichunutil/themes/green&black.json",
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/ichunutil/themes/green%26black.json",
             "MD5": "54bbe910ee0f659ca0d366ce38e610af",
             "path": "config/ichunutil/themes/green&black.json"
           }
@@ -5707,7 +5367,7 @@
           "type": "File",
           "artifact": {
             "size": 2044,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/ichunutil/themes/red&black.json",
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/ichunutil/themes/red%26black.json",
             "MD5": "990ef90f0207d1e84c119d0691ccdc9c",
             "path": "config/ichunutil/themes/red&black.json"
           }
@@ -5768,17 +5428,6 @@
           }
         },
         {
-          "id": "ironfurnaces-client.toml",
-          "name": "ironfurnaces-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 7308,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/ironfurnaces-client.toml",
-            "MD5": "3dd150cbe06771dce8cdda1ec895b06f",
-            "path": "config/ironfurnaces-client.toml"
-          }
-        },
-        {
           "id": "ironfurnaces.toml",
           "name": "ironfurnaces.toml",
           "type": "File",
@@ -5787,17 +5436,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/ironfurnaces.toml",
             "MD5": "d41d8cd98f00b204e9800998ecf8427e",
             "path": "config/ironfurnaces.toml"
-          }
-        },
-        {
-          "id": "irons_spellbooks-client.toml",
-          "name": "irons_spellbooks-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 3575,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/irons_spellbooks-client.toml",
-            "MD5": "b60f4e412f784df9e3a1e3ad8f5683ba",
-            "path": "config/irons_spellbooks-client.toml"
           }
         },
         {
@@ -5900,83 +5538,6 @@
           }
         },
         {
-          "id": "jei-client.ini",
-          "name": "jei-client.ini",
-          "type": "File",
-          "artifact": {
-            "size": 16999,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/jei/client/default/jei-client.ini",
-            "MD5": "4caaed4503cebaf32989c114c4f419d9",
-            "path": "config/jei/client/default/jei-client.ini"
-          }
-        },
-        {
-          "id": "jei-colors.ini",
-          "name": "jei-colors.ini",
-          "type": "File",
-          "artifact": {
-            "size": 1655,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/jei/client/default/jei-colors.ini",
-            "MD5": "d91575351ff8a83528a98a215b127bdb",
-            "path": "config/jei/client/default/jei-colors.ini"
-          }
-        },
-        {
-          "id": "jei-debug.ini",
-          "name": "jei-debug.ini",
-          "type": "File",
-          "artifact": {
-            "size": 1174,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/jei/client/default/jei-debug.ini",
-            "MD5": "da1cc755422f3aa23e559f19828b13f0",
-            "path": "config/jei/client/default/jei-debug.ini"
-          }
-        },
-        {
-          "id": "jei-mod-id-format.ini",
-          "name": "jei-mod-id-format.ini",
-          "type": "File",
-          "artifact": {
-            "size": 863,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/jei/client/default/jei-mod-id-format.ini",
-            "MD5": "c886f44e6e70c67b4dec1fd9a14121da",
-            "path": "config/jei/client/default/jei-mod-id-format.ini"
-          }
-        },
-        {
-          "id": "ingredient-list-mod-sort-order.ini",
-          "name": "ingredient-list-mod-sort-order.ini",
-          "type": "File",
-          "artifact": {
-            "size": 2311,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/jei/client/ingredient-list-mod-sort-order.ini",
-            "MD5": "3ad9e15f528612aaa77a0b1eba9932c2",
-            "path": "config/jei/client/ingredient-list-mod-sort-order.ini"
-          }
-        },
-        {
-          "id": "ingredient-list-type-sort-order.ini",
-          "name": "ingredient-list-type-sort-order.ini",
-          "type": "File",
-          "artifact": {
-            "size": 171,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/jei/client/ingredient-list-type-sort-order.ini",
-            "MD5": "45635451474954a5e9e32c814e983dea",
-            "path": "config/jei/client/ingredient-list-type-sort-order.ini"
-          }
-        },
-        {
-          "id": "recipe-category-sort-order.ini",
-          "name": "recipe-category-sort-order.ini",
-          "type": "File",
-          "artifact": {
-            "size": 4655,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/jei/client/recipe-category-sort-order.ini",
-            "MD5": "8dd38f8742cecfaae1f464172b1333cf",
-            "path": "config/jei/client/recipe-category-sort-order.ini"
-          }
-        },
-        {
           "id": "jei-server.ini",
           "name": "jei-server.ini",
           "type": "File",
@@ -6029,17 +5590,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/kaleidoscope_chinesefood-common.toml",
             "MD5": "549f811ddd6453cb4f1830ede399dd4d",
             "path": "config/kaleidoscope_chinesefood-common.toml"
-          }
-        },
-        {
-          "id": "kaleidoscope_cookery-client.toml",
-          "name": "kaleidoscope_cookery-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 118,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/kaleidoscope_cookery-client.toml",
-            "MD5": "267497e716c5cc2983632a76e8854234",
-            "path": "config/kaleidoscope_cookery-client.toml"
           }
         },
         {
@@ -6159,19 +5709,8 @@
           "artifact": {
             "size": 193,
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/libraryferret_1.properties",
-            "MD5": "b513e96d9818fecf847a3a8e1a07f294",
+            "MD5": "d6e9240d9e5d6c2ebd413a845db445c0",
             "path": "config/libraryferret_1.properties"
-          }
-        },
-        {
-          "id": "libtooltips-client.toml",
-          "name": "libtooltips-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 158,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/libtooltips-client.toml",
-            "MD5": "87912295f349bfb13cd6dec4e23f4ae9",
-            "path": "config/libtooltips-client.toml"
           }
         },
         {
@@ -6197,28 +5736,6 @@
           }
         },
         {
-          "id": "lodestone-client.toml",
-          "name": "lodestone-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 880,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/lodestone-client.toml",
-            "MD5": "1f290b0b7ad1e5fd7f36b0019b247601",
-            "path": "config/lodestone-client.toml"
-          }
-        },
-        {
-          "id": "lootr-client.toml",
-          "name": "lootr-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 243,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/lootr-client.toml",
-            "MD5": "516944f57737be53cf47cb4218bcb16f",
-            "path": "config/lootr-client.toml"
-          }
-        },
-        {
           "id": "lootr-common.toml",
           "name": "lootr-common.toml",
           "type": "File",
@@ -6230,17 +5747,6 @@
           }
         },
         {
-          "id": "malum-client.toml",
-          "name": "malum-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 300,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/malum-client.toml",
-            "MD5": "14f60d0bf6179cc6bafedba3335f4837",
-            "path": "config/malum-client.toml"
-          }
-        },
-        {
           "id": "malum-common.toml",
           "name": "malum-common.toml",
           "type": "File",
@@ -6249,28 +5755,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/malum-common.toml",
             "MD5": "c90c55f7f8c7f1c47101f7871631a8a9",
             "path": "config/malum-common.toml"
-          }
-        },
-        {
-          "id": "mantle-client.toml",
-          "name": "mantle-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 1302,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/mantle-client.toml",
-            "MD5": "d36a8b0c47934f2f705261d437b63bec",
-            "path": "config/mantle-client.toml"
-          }
-        },
-        {
-          "id": "settings.ini",
-          "name": "settings.ini",
-          "type": "File",
-          "artifact": {
-            "size": 1452,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/mezz_config/client/default/settings.ini",
-            "MD5": "18753ae443123c75636ab3cdd455bbc1",
-            "path": "config/mezz_config/client/default/settings.ini"
           }
         },
         {
@@ -6318,17 +5802,6 @@
           }
         },
         {
-          "id": "moonlight-client.toml",
-          "name": "moonlight-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 1027,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/moonlight-client.toml",
-            "MD5": "12be1e89e835cca57c9017fa96f2d7e0",
-            "path": "config/moonlight-client.toml"
-          }
-        },
-        {
           "id": "moonlight-common.toml",
           "name": "moonlight-common.toml",
           "type": "File",
@@ -6348,17 +5821,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/MouseTweaks.cfg",
             "MD5": "ff577ca09e989c07c056c7cdff465be3",
             "path": "config/MouseTweaks.cfg"
-          }
-        },
-        {
-          "id": "multibeds-client.toml",
-          "name": "multibeds-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 312,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/multibeds-client.toml",
-            "MD5": "599861f397f1ffbf357e90ec73877140",
-            "path": "config/multibeds-client.toml"
           }
         },
         {
@@ -6384,17 +5846,6 @@
           }
         },
         {
-          "id": "naturescompass-client.toml",
-          "name": "naturescompass-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 432,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/naturescompass-client.toml",
-            "MD5": "dfe7626832ede6b7b53e6a898b96e5d9",
-            "path": "config/naturescompass-client.toml"
-          }
-        },
-        {
           "id": "naturescompass-common.toml",
           "name": "naturescompass-common.toml",
           "type": "File",
@@ -6403,17 +5854,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/naturescompass-common.toml",
             "MD5": "8132c7685dde6077fc86903357929331",
             "path": "config/naturescompass-common.toml"
-          }
-        },
-        {
-          "id": "necronomicon.json5",
-          "name": "necronomicon.json5",
-          "type": "File",
-          "artifact": {
-            "size": 266,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/necronomicon.json5",
-            "MD5": "f5d72523e51844112485d6c21b8d51c3",
-            "path": "config/necronomicon.json5"
           }
         },
         {
@@ -6472,28 +5912,6 @@
           }
         },
         {
-          "id": "patchouli-client.toml",
-          "name": "patchouli-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 1091,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/patchouli-client.toml",
-            "MD5": "8abc03f47eb092528e4d5bda3e2ff172",
-            "path": "config/patchouli-client.toml"
-          }
-        },
-        {
-          "id": "pehkui-client.toml",
-          "name": "pehkui-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 138,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/pehkui-client.toml",
-            "MD5": "319a4fcb484d622b63c3b084f90aeb75",
-            "path": "config/pehkui-client.toml"
-          }
-        },
-        {
           "id": "pehkui-common.toml",
           "name": "pehkui-common.toml",
           "type": "File",
@@ -6502,17 +5920,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/pehkui-common.toml",
             "MD5": "598daff44b47eff89332e1677c59ca87",
             "path": "config/pehkui-common.toml"
-          }
-        },
-        {
-          "id": "playerrevive-client.json",
-          "name": "playerrevive-client.json",
-          "type": "File",
-          "artifact": {
-            "size": 131,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/playerrevive-client.json",
-            "MD5": "a3124ef28058a8afae83c56f160d237b",
-            "path": "config/playerrevive-client.json"
           }
         },
         {
@@ -6538,17 +5945,6 @@
           }
         },
         {
-          "id": "ponder-client.toml",
-          "name": "ponder-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 619,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/ponder-client.toml",
-            "MD5": "e923797057f201aaabb470187e768971",
-            "path": "config/ponder-client.toml"
-          }
-        },
-        {
           "id": "quark-common.toml",
           "name": "quark-common.toml",
           "type": "File",
@@ -6557,17 +5953,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/quark-common.toml",
             "MD5": "e67819c3475b18b5d02d7260c40653fe",
             "path": "config/quark-common.toml"
-          }
-        },
-        {
-          "id": "refurbished_furniture.client.toml",
-          "name": "refurbished_furniture.client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 1177,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/refurbished_furniture.client.toml",
-            "MD5": "ec31054abe6b75e64156dd6a84c82a94",
-            "path": "config/refurbished_furniture.client.toml"
           }
         },
         {
@@ -6648,28 +6033,6 @@
           }
         },
         {
-          "id": "rightclickharvest.json5",
-          "name": "rightclickharvest.json5",
-          "type": "File",
-          "artifact": {
-            "size": 609,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/rightclickharvest.json5",
-            "MD5": "6f1d5d9807c1df57d0495423a49cdde9",
-            "path": "config/rightclickharvest.json5"
-          }
-        },
-        {
-          "id": "savage_and_ravage-client.toml",
-          "name": "savage_and_ravage-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 81,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/savage_and_ravage-client.toml",
-            "MD5": "8ae013a4c25d825733ca6fd512f5d2e8",
-            "path": "config/savage_and_ravage-client.toml"
-          }
-        },
-        {
           "id": "savage_and_ravage-common.toml",
           "name": "savage_and_ravage-common.toml",
           "type": "File",
@@ -6678,17 +6041,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/savage_and_ravage-common.toml",
             "MD5": "75a527695733d433ac57ef5864caca5e",
             "path": "config/savage_and_ravage-common.toml"
-          }
-        },
-        {
-          "id": "scholar-client.toml",
-          "name": "scholar-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 862,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/scholar-client.toml",
-            "MD5": "401ca637c8aebc851b96c29e6b9e41e0",
-            "path": "config/scholar-client.toml"
           }
         },
         {
@@ -6703,36 +6055,14 @@
           }
         },
         {
-          "id": "securitycraft-client.toml",
-          "name": "securitycraft-client.toml",
+          "id": "collective.json",
+          "name": "collective.json",
           "type": "File",
           "artifact": {
-            "size": 1951,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/securitycraft-client.toml",
-            "MD5": "4e880d401dcf3ea7352ac2ea951b158b",
-            "path": "config/securitycraft-client.toml"
-          }
-        },
-        {
-          "id": "selling_bin-client.toml",
-          "name": "selling_bin-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 133,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/selling_bin-client.toml",
-            "MD5": "081468fa04831f37717e611e3c3eee82",
-            "path": "config/selling_bin-client.toml"
-          }
-        },
-        {
-          "id": "shetiphiancore-client.toml",
-          "name": "shetiphiancore-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 545,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/shetiphiancore-client.toml",
-            "MD5": "f75010648906b5a8f71bdcba2e412403",
-            "path": "config/shetiphiancore-client.toml"
+            "size": 3147,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/serilum/collective.json",
+            "MD5": "89e13fbd830fe9277f479075fd06503c",
+            "path": "config/serilum/collective.json"
           }
         },
         {
@@ -6758,28 +6088,6 @@
           }
         },
         {
-          "id": "client.toml",
-          "name": "client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 50,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/simplehats/client.toml",
-            "MD5": "6dbe986bf7b12a21f16e0d0905cd3682",
-            "path": "config/simplehats/client.toml"
-          }
-        },
-        {
-          "id": "common.toml",
-          "name": "common.toml",
-          "type": "File",
-          "artifact": {
-            "size": 345,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/simplehats/common.toml",
-            "MD5": "9fe0d457fd6264a9040c25ee09c2ab80",
-            "path": "config/simplehats/common.toml"
-          }
-        },
-        {
           "id": "simplehats.json",
           "name": "simplehats.json",
           "type": "File",
@@ -6791,14 +6099,14 @@
           }
         },
         {
-          "id": "simpleradio-client.toml",
-          "name": "simpleradio-client.toml",
+          "id": "common.toml",
+          "name": "common.toml",
           "type": "File",
           "artifact": {
-            "size": 1516,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/simpleradio-client.toml",
-            "MD5": "3b412812df897a77667450b2e2803f27",
-            "path": "config/simpleradio-client.toml"
+            "size": 345,
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/simplehats/common.toml",
+            "MD5": "9fe0d457fd6264a9040c25ee09c2ab80",
+            "path": "config/simplehats/common.toml"
           }
         },
         {
@@ -6956,17 +6264,6 @@
           }
         },
         {
-          "id": "sophisticatedcore-client.toml",
-          "name": "sophisticatedcore-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 478,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/sophisticatedcore-client.toml",
-            "MD5": "9b192028e54cc9ddfe9b11a23c16fec6",
-            "path": "config/sophisticatedcore-client.toml"
-          }
-        },
-        {
           "id": "sophisticatedcore-common.toml",
           "name": "sophisticatedcore-common.toml",
           "type": "File",
@@ -6975,17 +6272,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/sophisticatedcore-common.toml",
             "MD5": "e1e136ddf8e5e8de42647766796c8952",
             "path": "config/sophisticatedcore-common.toml"
-          }
-        },
-        {
-          "id": "sophisticatedstorage-client.toml",
-          "name": "sophisticatedstorage-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 652,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/sophisticatedstorage-client.toml",
-            "MD5": "82f340534e8e99ba465ec24277b462cf",
-            "path": "config/sophisticatedstorage-client.toml"
           }
         },
         {
@@ -7011,17 +6297,6 @@
           }
         },
         {
-          "id": "starcatcher-client.toml",
-          "name": "starcatcher-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 1664,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/starcatcher-client.toml",
-            "MD5": "59ea8f518c2e00b0d3eca2ee3a90297f",
-            "path": "config/starcatcher-client.toml"
-          }
-        },
-        {
           "id": "structureessentials.json",
           "name": "structureessentials.json",
           "type": "File",
@@ -7030,17 +6305,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/structureessentials.json",
             "MD5": "79845615058a03f3632903a5d82e5f0f",
             "path": "config/structureessentials.json"
-          }
-        },
-        {
-          "id": "supplementaries-client.toml",
-          "name": "supplementaries-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 9369,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/supplementaries-client.toml",
-            "MD5": "8464fb74fd96d68a3ff59c4a10a90172",
-            "path": "config/supplementaries-client.toml"
           }
         },
         {
@@ -7074,17 +6338,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/terrablender.toml",
             "MD5": "0a79fa039b71bf8d3942f677d3269576",
             "path": "config/terrablender.toml"
-          }
-        },
-        {
-          "id": "tinymultiblocklib-client.toml",
-          "name": "tinymultiblocklib-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 330,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/tinymultiblocklib-client.toml",
-            "MD5": "72f5a81342212ce504914e7f945ba552",
-            "path": "config/tinymultiblocklib-client.toml"
           }
         },
         {
@@ -7165,17 +6418,6 @@
           }
         },
         {
-          "id": "traveloptics-client.toml",
-          "name": "traveloptics-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 2027,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/traveloptics/traveloptics-client.toml",
-            "MD5": "0ceb1ebf8737a4ef503cb1e82d0bb75c",
-            "path": "config/traveloptics/traveloptics-client.toml"
-          }
-        },
-        {
           "id": "traveloptics-common.toml",
           "name": "traveloptics-common.toml",
           "type": "File",
@@ -7242,17 +6484,6 @@
           }
         },
         {
-          "id": "villagertradingplus-1.0-config.json5",
-          "name": "villagertradingplus-1.0-config.json5",
-          "type": "File",
-          "artifact": {
-            "size": 3092,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/villagertradingplus/villagertradingplus-1.0-config.json5",
-            "MD5": "57c8ae57d31f30e1d9b6ec19db22ac31",
-            "path": "config/villagertradingplus/villagertradingplus-1.0-config.json5"
-          }
-        },
-        {
           "id": "vinery.toml",
           "name": "vinery.toml",
           "type": "File",
@@ -7308,17 +6539,6 @@
           }
         },
         {
-          "id": "voicechat-client.properties",
-          "name": "voicechat-client.properties",
-          "type": "File",
-          "artifact": {
-            "size": 5063,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/voicechat/voicechat-client.properties",
-            "MD5": "02a2a505450f5a5c5c112a3975c306de",
-            "path": "config/voicechat/voicechat-client.properties"
-          }
-        },
-        {
           "id": "voicechat-server.properties",
           "name": "voicechat-server.properties",
           "type": "File",
@@ -7327,39 +6547,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/voicechat/voicechat-server.properties",
             "MD5": "797d4987cdca5c61c1f0f712e4fbc190",
             "path": "config/voicechat/voicechat-server.properties"
-          }
-        },
-        {
-          "id": "voicechat-client.toml",
-          "name": "voicechat-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 94,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/voicechat-client.toml",
-            "MD5": "2fb2989fe60bf9a60eb6e8946ce4bb12",
-            "path": "config/voicechat-client.toml"
-          }
-        },
-        {
-          "id": "waterframes-client.toml",
-          "name": "waterframes-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 1034,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/waterframes-client.toml",
-            "MD5": "abbf63769a07b343f0a70593ce163151",
-            "path": "config/waterframes-client.toml"
-          }
-        },
-        {
-          "id": "custom_vlc_path.txt",
-          "name": "custom_vlc_path.txt",
-          "type": "File",
-          "artifact": {
-            "size": 0,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/watermedia/custom_vlc_path.txt",
-            "MD5": "d41d8cd98f00b204e9800998ecf8427e",
-            "path": "config/watermedia/custom_vlc_path.txt"
           }
         },
         {
@@ -7393,62 +6580,6 @@
             "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/files/config/zeta-common.toml",
             "MD5": "38b8f978628d549cee47816b1cf5f409",
             "path": "config/zeta-common.toml"
-          }
-        },
-        {
-          "id": "com.sk89q.worldedit:worldedit:7.2.15+6463-5ca4dff@jar",
-          "name": "WorldEdit",
-          "type": "ForgeMod",
-          "required": {
-            "value": true,
-            "def": true
-          },
-          "artifact": {
-            "size": 5825402,
-            "MD5": "bd0e7cff7896348faab92e43300d0639",
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/worldedit-mod-7.2.15.jar"
-          }
-        },
-        {
-          "id": "net.mcreator:csmp:1.0.0@jar",
-          "name": "CSMP",
-          "type": "ForgeMod",
-          "required": {
-            "value": true,
-            "def": true
-          },
-          "artifact": {
-            "size": 2019978,
-            "MD5": "839ad23cf214407e193c8cbcfee560fb",
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/CSMP%201.0.0.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:connector:1.0.0-beta.47+1.20.1@jar",
-          "name": "Connector",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 5043863,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/Connector-1.0.0-beta.47%2B1.20.1.jar",
-            "MD5": "3a52384e15ed1ccb779a328e9aa3028c"
-          },
-          "required": {
-            "value": true,
-            "def": true
-          }
-        },
-        {
-          "id": "net.fabricmc.fabric.impl.sinytra:fabric_api:0.92.6+1.11.14+1.20.1@jar",
-          "name": "Forgified Fabric API",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 3065813,
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/fabric-api-0.92.6%2B1.11.14%2B1.20.1.jar",
-            "MD5": "2859d401e221e94acf0b48c5f7efa50b"
-          },
-          "required": {
-            "value": true,
-            "def": true
           }
         }
       ]
