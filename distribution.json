@@ -12,7 +12,7 @@
       "name": "Cantheris SMP (Minecraft 1.20.1)",
       "description": "Cantheris SMP Running Minecraft 1.20.1 (Forge v47.4.10)",
       "icon": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/server-icon.png",
-      "version": "1.0.20",
+      "version": "1.0.21",
       "address": "177.128.246.179:5060",
       "minecraftVersion": "1.20.1",
       "discord": {
@@ -6589,13 +6589,13 @@
           }
         },
         {
-          "id": "local.mods:amendments:1.20-1.2.19@jar",
+          "id": "local.mods:amendments:1.20-2.2.6@jar",
           "name": "Amendments",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1031095,
-            "MD5": "f7d92c04d8880072ca435637cb0a5436",
-            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/amendments-1.20-1.2.19.jar"
+            "size": 1315525,
+            "MD5": "76580e095575d9ad8a699a25a3e46db0",
+            "url": "https://yasmic-star.github.io/launcher-files/servers/Cantheris%20SMP-1.20.1/forgemods/required/amendments-1.20-2.2.6.jar"
           }
         },
         {
