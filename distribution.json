@@ -3256,13 +3256,13 @@
         },
         {
           "id": "catheris.mods:m1d1542525bd9a27059de:1",
-          "name": "RitualSMP-0.4.2.jar",
+          "name": "RitualSMP-0.4.3.jar",
           "type": "ForgeMod",
           "artifact": {
-            "size": 32113,
-            "MD5": "97f36407bc8ef81ccadee82e229ba1fd",
-            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/RitualSMP-0.4.2.jar",
-            "path": "RitualSMP-0.4.2.jar"
+            "size": 32335,
+            "MD5": "5ca3fe5fef0b8bdb851beb72231c9194",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/RitualSMP-0.4.3.jar",
+            "path": "RitualSMP-0.4.3.jar"
           }
         },
         {
@@ -3894,6 +3894,47 @@
             "MD5": "862516ce5f9c976e11244270284a11e5",
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/%5B1.21.1%5D%20SecurityCraft%20v1.10.2.1.jar",
             "path": "[1.21.1] SecurityCraft v1.10.2.1.jar"
+          }
+        },
+        {
+          "id": "catheris.mods:ma168176d5ca332366531:1",
+          "name": "livinghorizons-neoforge-1.12.0-1.21.1.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 13628173,
+            "MD5": "0b2981db79364f80d41206b3267c1116",
+            "url": "https://edge.forgecdn.net/files/9621/032/livinghorizons-neoforge-1.12.0-1.21.1.jar",
+            "path": "livinghorizons-neoforge-1.12.0-1.21.1.jar"
+          },
+          "required": {
+            "def": false,
+            "value": false
+          }
+        },
+        {
+          "id": "catheris.mods:mcf9926d9fe6a27e4144f:1",
+          "name": "cirrus-neoforge-1.21.1-1.4.2.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 6486468,
+            "MD5": "a1147e32c54c86bdff09a288d1d4961e",
+            "url": "https://edge.forgecdn.net/files/9396/939/cirrus-neoforge-1.21.1-1.4.2.jar",
+            "path": "cirrus-neoforge-1.21.1-1.4.2.jar"
+          },
+          "required": {
+            "def": false,
+            "value": false
+          }
+        },
+        {
+          "id": "catheris.mods:m9af263218bd7fe41dcbb:1",
+          "name": "CSMP_Balao-1.21.1-1.0.8.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 644298,
+            "MD5": "71f6cb50103f97677b78da67dd2ef7e7",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/CSMP_Balao-1.21.1-1.0.8.jar",
+            "path": "CSMP_Balao-1.21.1-1.0.8.jar"
           }
         }
       ],
