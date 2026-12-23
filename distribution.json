@@ -3936,6 +3936,17 @@
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/CSMP_Balao-1.21.1-1.0.8.jar",
             "path": "CSMP_Balao-1.21.1-1.0.8.jar"
           }
+        },
+        {
+          "id": "catheris.mods:mdfae7bbf9a09be9b148f:1",
+          "name": "csmp-profissoes-0.7.9.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 357216,
+            "MD5": "57d9f620437c940d5bd064dbbccb21b5",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/csmp-profissoes-0.7.9.jar",
+            "path": "csmp-profissoes-0.7.9.jar"
+          }
         }
       ],
       "defaults": {
