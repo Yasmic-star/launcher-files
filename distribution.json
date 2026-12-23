@@ -3,7 +3,7 @@
   "servers": [
     {
       "id": "Catheris-NeoForge-1.21.1",
-      "name": "Catheris (NeoForge 1.21.1)",
+      "name": "Cantheris",
       "description": "Minecraft 1.21.1 com NeoForge 21.1.268",
       "version": "1.0.0",
       "address": "jogar.cantheris.com.br",
@@ -3900,7 +3900,8 @@
       "defaults": {
         "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/defaults.zip",
         "sha256": "b7ec5f54c49c5238955f695a745df1e5511054d265e191408d64e580f483281c"
-      }
+      },
+      "icon": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/icon.webp"
     }
   ]
 }
