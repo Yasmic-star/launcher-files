@@ -1769,21 +1769,6 @@
           }
         },
         {
-          "id": "catheris.mods:mcfd229d4f1bb086fd14c:1",
-          "name": "fancymenu_neoforge_3.6.2_MC_1.21.1.jar",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 3377905,
-            "MD5": "fc04a6e65774f2bfa6830a58b9d52bf7",
-            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/fancymenu_neoforge_3.6.2_MC_1.21.1.jar",
-            "path": "fancymenu_neoforge_3.6.2_MC_1.21.1.jar"
-          },
-          "required": {
-            "def": true,
-            "value": false
-          }
-        },
-        {
           "id": "catheris.mods:m832baf2e350c7dab4df3:1",
           "name": "fancytabsections-6.2.1-NEOFORGE-1.21.1.jar",
           "type": "ForgeMod",
