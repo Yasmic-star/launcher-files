@@ -3780,28 +3780,6 @@
           }
         },
         {
-          "id": "catheris.mods:m8479730d7440d8ea5037:1",
-          "name": "watermedia-2.1.37.jar",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 37046674,
-            "MD5": "4a09ad3ea22ad258802605b8aa929bbd",
-            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/watermedia-2.1.37.jar",
-            "path": "watermedia-2.1.37.jar"
-          }
-        },
-        {
-          "id": "catheris.mods:m5ed2b36c78c519f4e939:1",
-          "name": "watermedia_youtube_plugin-2.1.2.jar",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 3830072,
-            "MD5": "5b0ed7502f1d3c0553e6d536d5a74d4a",
-            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/watermedia_youtube_plugin-2.1.2.jar",
-            "path": "watermedia_youtube_plugin-2.1.2.jar"
-          }
-        },
-        {
           "id": "catheris.mods:ma34ae4abaf9ec99f6833:1",
           "name": "watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
           "type": "ForgeMod",
@@ -3909,6 +3887,28 @@
             "MD5": "862516ce5f9c976e11244270284a11e5",
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/%5B1.21.1%5D%20SecurityCraft%20v1.10.2.1.jar",
             "path": "[1.21.1] SecurityCraft v1.10.2.1.jar"
+          }
+        },
+        {
+          "id": "catheris.mods:m05fb4933660747847b0b:1",
+          "name": "watermedia-3.0.1.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3331207,
+            "MD5": "11ac48569cd24acf8a068e37d1abf7b3",
+            "url": "https://mediafilez.forgecdn.net/files/9457/480/watermedia-3.0.1.jar",
+            "path": "watermedia-3.0.1.jar"
+          }
+        },
+        {
+          "id": "catheris.mods:m052be4175a045e1642f2:1",
+          "name": "watermedia_binaries-3.0.1.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 152313121,
+            "MD5": "d3b912a8372a9df24d01c53938961955",
+            "url": "https://mediafilez.forgecdn.net/files/9457/438/watermedia_binaries-3.0.1.jar",
+            "path": "watermedia_binaries-3.0.1.jar"
           }
         }
       ],
