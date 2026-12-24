@@ -3939,13 +3939,13 @@
         },
         {
           "id": "catheris.mods:m461880bedbffd3abc96c:1",
-          "name": "csmp-profissoes-0.8.0.jar",
+          "name": "csmp-profissoes-0.8.5.jar",
           "type": "ForgeMod",
           "artifact": {
-            "size": 357660,
-            "MD5": "651a01b002fa10cb77af09e312e12ad5",
-            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/csmp-profissoes-0.8.0.jar",
-            "path": "csmp-profissoes-0.8.0.jar"
+            "size": 360215,
+            "MD5": "d97fc23a09ed2a3b42b3b102b8dc9847",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/csmp-profissoes-0.8.5.jar",
+            "path": "csmp-profissoes-0.8.5.jar"
           }
         }
       ],
