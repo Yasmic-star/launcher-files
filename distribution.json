@@ -3969,6 +3969,17 @@
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/handson_letsdo-neoforge-1.21.1-1.3.4.jar",
             "path": "handson_letsdo-neoforge-1.21.1-1.3.4.jar"
           }
+        },
+        {
+          "id": "catheris.mods:m83d0ecdb91dfda1e14dd:1",
+          "name": "journeymap-neoforge-1.21.1-6.0.11.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4343288,
+            "MD5": "7db971caf74149102a43830ba1e0f337",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/journeymap-neoforge-1.21.1-6.0.11.jar",
+            "path": "journeymap-neoforge-1.21.1-6.0.11.jar"
+          }
         }
       ],
       "defaults": {
