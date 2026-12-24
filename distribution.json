@@ -3928,24 +3928,57 @@
         },
         {
           "id": "catheris.mods:m9af263218bd7fe41dcbb:1",
-          "name": "CSMP_Balao-1.21.1-1.0.8.jar",
+          "name": "CSMP_Balao-1.21.1-1.0.10.jar",
           "type": "ForgeMod",
           "artifact": {
-            "size": 644298,
-            "MD5": "71f6cb50103f97677b78da67dd2ef7e7",
-            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/CSMP_Balao-1.21.1-1.0.8.jar",
-            "path": "CSMP_Balao-1.21.1-1.0.8.jar"
+            "size": 645032,
+            "MD5": "953e5b90eb7292ec4b7fcf484bd71b27",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/CSMP_Balao-1.21.1-1.0.10.jar",
+            "path": "CSMP_Balao-1.21.1-1.0.10.jar"
           }
         },
         {
           "id": "catheris.mods:m461880bedbffd3abc96c:1",
-          "name": "csmp-profissoes-0.8.5.jar",
+          "name": "csmp-profissoes-0.8.6.jar",
           "type": "ForgeMod",
           "artifact": {
-            "size": 360215,
-            "MD5": "d97fc23a09ed2a3b42b3b102b8dc9847",
-            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/csmp-profissoes-0.8.5.jar",
-            "path": "csmp-profissoes-0.8.5.jar"
+            "size": 360836,
+            "MD5": "361f66275bc16869d6ea338ffacabff2",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/csmp-profissoes-0.8.6.jar",
+            "path": "csmp-profissoes-0.8.6.jar"
+          }
+        },
+        {
+          "id": "catheris.mods:m750f24dacc3e0f7114b7:1",
+          "type": "ForgeMod",
+          "name": "diegesis-neoforge-1.21.1-1.0.0-beta.27.jar",
+          "artifact": {
+            "size": 2086886,
+            "MD5": "71981a86fbf9ad4a1b821bfdbfc9327c",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/diegesis-neoforge-1.21.1-1.0.0-beta.27.jar",
+            "path": "diegesis-neoforge-1.21.1-1.0.0-beta.27.jar"
+          }
+        },
+        {
+          "id": "catheris.mods:m2423b3f58d882a3385da:1",
+          "type": "ForgeMod",
+          "name": "handson_delight-neoforge-1.21.1-1.10.0.jar",
+          "artifact": {
+            "size": 2200304,
+            "MD5": "71ccc20314a2d8e8f168dfa4f7e1b88c",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/handson_delight-neoforge-1.21.1-1.10.0.jar",
+            "path": "handson_delight-neoforge-1.21.1-1.10.0.jar"
+          }
+        },
+        {
+          "id": "catheris.mods:m3cea6b9705e28942852b:1",
+          "type": "ForgeMod",
+          "name": "handson_letsdo-neoforge-1.21.1-1.3.4.jar",
+          "artifact": {
+            "size": 1302637,
+            "MD5": "6e613bc94dfb1418ed0d6c1e90fe4307",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/handson_letsdo-neoforge-1.21.1-1.3.4.jar",
+            "path": "handson_letsdo-neoforge-1.21.1-1.3.4.jar"
           }
         }
       ],
