@@ -3969,6 +3969,17 @@
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/handson_letsdo-neoforge-1.21.1-1.3.4.jar",
             "path": "handson_letsdo-neoforge-1.21.1-1.3.4.jar"
           }
+        },
+        {
+          "id": "catheris.mods:m3de65699a1b35990c5b8:1",
+          "name": "anarchy_rpg-neoforge-3.0.2-1.21.1.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 7116400,
+            "MD5": "9effb8efbd71029993ff13d8d1c2dc22",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/anarchy_rpg-neoforge-3.0.2-1.21.1.jar",
+            "path": "anarchy_rpg-neoforge-3.0.2-1.21.1.jar"
+          }
         }
       ],
       "defaults": {
