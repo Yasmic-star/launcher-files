@@ -3980,6 +3980,17 @@
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/journeymap-neoforge-1.21.1-6.0.11.jar",
             "path": "journeymap-neoforge-1.21.1-6.0.11.jar"
           }
+        },
+        {
+          "id": "catheris.mods:m2fe7b9c16ae2938a7704:1",
+          "name": "TreeChop-1.21.1-neoforge-0.19.3.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 517750,
+            "MD5": "c87da07af73f649d1fe4ec6ca6d5a3ea",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/TreeChop-1.21.1-neoforge-0.19.3.jar",
+            "path": "TreeChop-1.21.1-neoforge-0.19.3.jar"
+          }
         }
       ],
       "defaults": {
