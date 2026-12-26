@@ -3917,13 +3917,13 @@
         },
         {
           "id": "catheris.mods:m9af263218bd7fe41dcbb:1",
-          "name": "CSMP_Balao-1.21.1-1.0.10.jar",
+          "name": "CSMP_Balao-1.21.1-1.0.16.jar",
           "type": "ForgeMod",
           "artifact": {
-            "size": 645032,
-            "MD5": "953e5b90eb7292ec4b7fcf484bd71b27",
-            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/CSMP_Balao-1.21.1-1.0.10.jar",
-            "path": "CSMP_Balao-1.21.1-1.0.10.jar"
+            "size": 649835,
+            "MD5": "f12f54862e9c23a75cf7698284deb2a0",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/CSMP_Balao-1.21.1-1.0.16.jar",
+            "path": "CSMP_Balao-1.21.1-1.0.16.jar"
           }
         },
         {
