@@ -3991,6 +3991,39 @@
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/TreeChop-1.21.1-neoforge-0.19.3.jar",
             "path": "TreeChop-1.21.1-neoforge-0.19.3.jar"
           }
+        },
+        {
+          "id": "catheris.mods:mfb453176ceae3535eecd:1",
+          "name": "aeronauticscompat-1.1.3.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 43764,
+            "MD5": "5a6289fb0d3de28c151c0b15ac887961",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/aeronauticscompat-1.1.3.jar",
+            "path": "aeronauticscompat-1.1.3.jar"
+          }
+        },
+        {
+          "id": "catheris.mods:m2803c985e1b93f4c9db1:1",
+          "name": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 33133981,
+            "MD5": "57dcd062476bad02d3d51537e21c06a0",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+            "path": "create-aeronautics-bundled-1.21.1-1.3.3.jar"
+          }
+        },
+        {
+          "id": "catheris.mods:m9526f6772c19916ec985:1",
+          "name": "sable-neoforge-1.21.1-2.0.7.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 13035732,
+            "MD5": "baee832f1cf430271720720c82db249b",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/sable-neoforge-1.21.1-2.0.7.jar",
+            "path": "sable-neoforge-1.21.1-2.0.7.jar"
+          }
         }
       ],
       "defaults": {
