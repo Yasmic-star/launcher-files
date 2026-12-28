@@ -1545,17 +1545,6 @@
           }
         },
         {
-          "id": "catheris.mods:m26ef46bdfe9d077fb422:1",
-          "name": "dressmycat-neoforge-1.21.1-1.1.5.jar",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 297620,
-            "MD5": "49803237434352ea658e193af95d3fa2",
-            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/dressmycat-neoforge-1.21.1-1.1.5.jar",
-            "path": "dressmycat-neoforge-1.21.1-1.1.5.jar"
-          }
-        },
-        {
           "id": "catheris.mods:mdb4d33a7bce875064740:1",
           "name": "druids-neoforge-1.4+1.21.1.jar",
           "type": "ForgeMod",
