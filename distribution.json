@@ -558,7 +558,7 @@
         },
         {
           "id": "catheris.mods:m687efa92a0c2b53353af:1",
-          "name": "additional_lights-neoforge-1.21-2.1.10.jar",
+          "name": "Additional Lights",
           "type": "ForgeMod",
           "artifact": {
             "size": 514194,
@@ -569,7 +569,7 @@
         },
         {
           "id": "catheris.mods:m1ccbccbaa38a5dc83583:1",
-          "name": "additional_rpg_jewelry-neoforge-2.4.0+1.21.1.jar",
+          "name": "Additional Jewelry",
           "type": "ForgeMod",
           "artifact": {
             "size": 271165,
@@ -580,7 +580,7 @@
         },
         {
           "id": "catheris.mods:mb735a29b7afbbb54e482:1",
-          "name": "alexsmobs-1.22.10.jar",
+          "name": "Alex's Mobs",
           "type": "ForgeMod",
           "artifact": {
             "size": 26354119,
@@ -591,7 +591,7 @@
         },
         {
           "id": "catheris.mods:m3bbbd33aecf3e9d5cc9a:1",
-          "name": "almanac-neoforge-1.21.1-1.26.11.1.jar",
+          "name": "Almanac",
           "type": "ForgeMod",
           "artifact": {
             "size": 430991,
@@ -602,7 +602,7 @@
         },
         {
           "id": "catheris.mods:md901f9248191b880dbaa:1",
-          "name": "amendments-1.21-2.3.6-neoforge.jar",
+          "name": "Amendments",
           "type": "ForgeMod",
           "artifact": {
             "size": 1252869,
@@ -613,7 +613,7 @@
         },
         {
           "id": "catheris.mods:mbb71f63c1398bebc4a63:1",
-          "name": "another_furniture-neoforge-4.0.3.jar",
+          "name": "Another Furniture",
           "type": "ForgeMod",
           "artifact": {
             "size": 2422436,
@@ -624,7 +624,7 @@
         },
         {
           "id": "catheris.mods:me99578b13d847becc51a:1",
-          "name": "ApothicAttributes-1.21.1-2.11.0.jar",
+          "name": "Apothic Attributes",
           "type": "ForgeMod",
           "artifact": {
             "size": 319609,
@@ -635,7 +635,7 @@
         },
         {
           "id": "catheris.mods:mcf472cd8cf11f2e2bded:1",
-          "name": "appleskin-neoforge-mc1.21-3.0.9.jar",
+          "name": "AppleSkin",
           "type": "ForgeMod",
           "artifact": {
             "size": 75804,
@@ -646,7 +646,7 @@
         },
         {
           "id": "catheris.mods:m440edf711ddbe7328862:1",
-          "name": "archers-neoforge-3.1.3+1.21.1.jar",
+          "name": "Archers (RPG Series)",
           "type": "ForgeMod",
           "artifact": {
             "size": 903289,
@@ -657,7 +657,7 @@
         },
         {
           "id": "catheris.mods:m22d3ce8829146e7fd993:1",
-          "name": "archers_expansion-neoforge-2.2.2-1.21.1.jar",
+          "name": "Archers Expansion",
           "type": "ForgeMod",
           "artifact": {
             "size": 1022189,
@@ -668,7 +668,7 @@
         },
         {
           "id": "catheris.mods:m24d0e1294998629db2ed:1",
-          "name": "architects_palette-neoforge-1.21.1-1.4.0-beta.5.jar",
+          "name": "Architects Palette",
           "type": "ForgeMod",
           "artifact": {
             "size": 2844281,
@@ -679,7 +679,7 @@
         },
         {
           "id": "catheris.mods:m1a7e1f15f27a45c00ac0:1",
-          "name": "architectury-13.0.12-neoforge.jar",
+          "name": "Architectury",
           "type": "ForgeMod",
           "artifact": {
             "size": 584731,
@@ -690,7 +690,7 @@
         },
         {
           "id": "catheris.mods:m73f70bba8b8dd38ba0f0:1",
-          "name": "armory-neoforge-1.5.2+1.21.1.jar",
+          "name": "Armory (RPG Series)",
           "type": "ForgeMod",
           "artifact": {
             "size": 627411,
@@ -701,7 +701,7 @@
         },
         {
           "id": "catheris.mods:m62c13475c1e1233d3a37:1",
-          "name": "armor_model_api-neoforge-1.1.0+1.21.1.jar",
+          "name": "Armor Model API",
           "type": "ForgeMod",
           "artifact": {
             "size": 91856,
@@ -712,7 +712,7 @@
         },
         {
           "id": "catheris.mods:m3baf90fd57a1d6d148f7:1",
-          "name": "arsenal-neoforge-1.5.0+1.21.1.jar",
+          "name": "Arsenal (RPG Series)",
           "type": "ForgeMod",
           "artifact": {
             "size": 1224482,
@@ -723,7 +723,7 @@
         },
         {
           "id": "catheris.mods:m91e553e713f5af4866b5:1",
-          "name": "artifacts-neoforge-13.2.5.jar",
+          "name": "Artifacts",
           "type": "ForgeMod",
           "artifact": {
             "size": 1086922,
@@ -734,7 +734,7 @@
         },
         {
           "id": "catheris.mods:m4d10736e9b4a6d89576e:1",
-          "name": "arts_and_crafts-neoforge-1.21.1-1.6.1.jar",
+          "name": "Arts & Crafts",
           "type": "ForgeMod",
           "artifact": {
             "size": 4547904,
@@ -745,7 +745,7 @@
         },
         {
           "id": "catheris.mods:macfeb336a2d2bca010b8:1",
-          "name": "AsyncParticles-21.1.5.1-alpha.2-1.21.1.jar",
+          "name": "AsyncParticles",
           "type": "ForgeMod",
           "artifact": {
             "size": 2030274,
@@ -760,7 +760,7 @@
         },
         {
           "id": "catheris.mods:md1f1b1afbe76266e5c04:1",
-          "name": "athena-neoforge-1.21.1-4.0.6.jar",
+          "name": "Athena",
           "type": "ForgeMod",
           "artifact": {
             "size": 99944,
@@ -771,7 +771,7 @@
         },
         {
           "id": "catheris.mods:m77cc526fd7010607f17c:1",
-          "name": "attributefix-neoforge-1.21.1-21.1.3.jar",
+          "name": "AttributeFix",
           "type": "ForgeMod",
           "artifact": {
             "size": 19809,
@@ -782,7 +782,7 @@
         },
         {
           "id": "catheris.mods:m50148510578952c6158d:1",
-          "name": "Axiom-6.2.1-for-MC1.21.1.jar",
+          "name": "Axiom",
           "type": "ForgeMod",
           "artifact": {
             "size": 46494047,
@@ -793,7 +793,7 @@
         },
         {
           "id": "catheris.mods:mfe830096df6b7abeba85:1",
-          "name": "azurelib-neo-1.21.1-3.2.12.jar",
+          "name": "AzureLib",
           "type": "ForgeMod",
           "artifact": {
             "size": 1432687,
@@ -804,7 +804,7 @@
         },
         {
           "id": "catheris.mods:mb8383d2449b6ed66c931:1",
-          "name": "balm-neoforge-1.21.1-21.0.68.jar",
+          "name": "Balm",
           "type": "ForgeMod",
           "artifact": {
             "size": 786009,
@@ -815,7 +815,7 @@
         },
         {
           "id": "catheris.mods:mb7af0956bdc234ce100f:1",
-          "name": "bards_rpg-neoforge-1.2.2-1.21.1.jar",
+          "name": "Bard",
           "type": "ForgeMod",
           "artifact": {
             "size": 9708670,
@@ -826,7 +826,7 @@
         },
         {
           "id": "catheris.mods:m034191909f8556da6566:1",
-          "name": "berserker_rpg-neoforge-3.2.1-1.21.1.jar",
+          "name": "Berserker",
           "type": "ForgeMod",
           "artifact": {
             "size": 626797,
@@ -837,7 +837,7 @@
         },
         {
           "id": "catheris.mods:m8135aa7d9310c493d5c6:1",
-          "name": "better-advanced-tooltips-2101.1.0-build.5.jar",
+          "name": "Better Advanced Tooltips",
           "type": "ForgeMod",
           "artifact": {
             "size": 37653,
@@ -852,7 +852,7 @@
         },
         {
           "id": "catheris.mods:m11fa36e5c874a8dadf74:1",
-          "name": "bettercombat-neoforge-2.4.0+1.21.1.jar",
+          "name": "Better Combat",
           "type": "ForgeMod",
           "artifact": {
             "size": 1045389,
@@ -863,7 +863,7 @@
         },
         {
           "id": "catheris.mods:m5664b7d8d88c7dac7fb9:1",
-          "name": "betterfpsdist-1.21.1-6.1.jar",
+          "name": "betterfpsdist mod",
           "type": "ForgeMod",
           "artifact": {
             "size": 23505,
@@ -878,7 +878,7 @@
         },
         {
           "id": "catheris.mods:mc13d64c8430b071b1732:1",
-          "name": "bettersearch-neoforge-1.21.1-1.6.4.jar",
+          "name": "Better Search",
           "type": "ForgeMod",
           "artifact": {
             "size": 801754,
@@ -889,7 +889,7 @@
         },
         {
           "id": "catheris.mods:m8acd0aa4d1f8198f6e83:1",
-          "name": "bookshelf-neoforge-1.21.1-21.1.81.jar",
+          "name": "Bookshelf",
           "type": "ForgeMod",
           "artifact": {
             "size": 328813,
@@ -900,7 +900,7 @@
         },
         {
           "id": "catheris.mods:md560b3d7331c35fbbe32:1",
-          "name": "born_in_chaos_[Neoforge]_1.21.1_1.7.6.jar",
+          "name": "Born in Chaos",
           "type": "ForgeMod",
           "artifact": {
             "size": 11842184,
@@ -911,7 +911,7 @@
         },
         {
           "id": "catheris.mods:mf4cfb80fc59071aafb58:1",
-          "name": "Botania-Revived-1.21.1-3.0.8-NeoForge.jar",
+          "name": "Botania Revived",
           "type": "ForgeMod",
           "artifact": {
             "size": 18913757,
@@ -922,7 +922,7 @@
         },
         {
           "id": "catheris.mods:mcb25366842970731b260:1",
-          "name": "bundle-api-neoforge-1.1.0.jar",
+          "name": "BundleAPI",
           "type": "ForgeMod",
           "artifact": {
             "size": 64124,
@@ -933,7 +933,7 @@
         },
         {
           "id": "catheris.mods:m12d97b7d4a5ee4ded467:1",
-          "name": "bwncr-neoforge-1.21.1-3.20.4.jar",
+          "name": "Bad Wither No Cookie Reloaded",
           "type": "ForgeMod",
           "artifact": {
             "size": 28573,
@@ -944,7 +944,7 @@
         },
         {
           "id": "catheris.mods:m4c040e8cfe5e5feb13a5:1",
-          "name": "Camerapture-1.10.12+mc1.21.1-neoforge.jar",
+          "name": "Camerapture",
           "type": "ForgeMod",
           "artifact": {
             "size": 1977667,
@@ -955,7 +955,7 @@
         },
         {
           "id": "catheris.mods:m36ccefd65fc5dfa2f793:1",
-          "name": "chefworkbench-1.21.1-neoforge-1.1.0.jar",
+          "name": "Chef's Workbench",
           "type": "ForgeMod",
           "artifact": {
             "size": 519306,
@@ -966,7 +966,7 @@
         },
         {
           "id": "catheris.mods:m15e30d3cb81bbe9e02ba:1",
-          "name": "Chimes-v2.1.1-1.21.1-NeoForge.jar",
+          "name": "Chimes",
           "type": "ForgeMod",
           "artifact": {
             "size": 12478373,
@@ -977,7 +977,7 @@
         },
         {
           "id": "catheris.mods:m093466cf5fe09c0e28a3:1",
-          "name": "chipped-neoforge-1.21.1-4.0.2.jar",
+          "name": "Chipped",
           "type": "ForgeMod",
           "artifact": {
             "size": 15020578,
@@ -988,7 +988,7 @@
         },
         {
           "id": "catheris.mods:m4b3f144cc660f8a41a9e:1",
-          "name": "chisel-neoforge-2.0.1+mc1.21.1.jar",
+          "name": "Chisel Reborn",
           "type": "ForgeMod",
           "artifact": {
             "size": 8268524,
@@ -999,7 +999,7 @@
         },
         {
           "id": "catheris.mods:m07cc8ce434f0e0df5260:1",
-          "name": "chunksending-1.21-4.1.jar",
+          "name": "chunksending mod",
           "type": "ForgeMod",
           "artifact": {
             "size": 27213,
@@ -1010,7 +1010,7 @@
         },
         {
           "id": "catheris.mods:m07d898e2c039d1ba920b:1",
-          "name": "Chunky-NeoForge-1.4.23.jar",
+          "name": "Chunky",
           "type": "ForgeMod",
           "artifact": {
             "size": 340572,
@@ -1021,7 +1021,7 @@
         },
         {
           "id": "catheris.mods:ma06c6e34da16f76664df:1",
-          "name": "citadel-2.7.1-1.21.1.jar",
+          "name": "Citadel",
           "type": "ForgeMod",
           "artifact": {
             "size": 3033076,
@@ -1032,7 +1032,7 @@
         },
         {
           "id": "catheris.mods:m6bc0fae91b0faa1da0aa:1",
-          "name": "cloth-config-15.0.166-neoforge.jar",
+          "name": "Cloth Config v15 API",
           "type": "ForgeMod",
           "artifact": {
             "size": 1164704,
@@ -1043,7 +1043,7 @@
         },
         {
           "id": "catheris.mods:mee67172659472c5c0acc:1",
-          "name": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+          "name": "Clumps",
           "type": "ForgeMod",
           "artifact": {
             "size": 18382,
@@ -1054,7 +1054,7 @@
         },
         {
           "id": "catheris.mods:mdc3fcfdb7abc11989e95:1",
-          "name": "cluttered-[NeoForge]-3.0.3-1.21.1.jar",
+          "name": "Cluttered",
           "type": "ForgeMod",
           "artifact": {
             "size": 5404861,
@@ -1065,7 +1065,7 @@
         },
         {
           "id": "catheris.mods:m274ca59cfbb621c9f2e4:1",
-          "name": "CMDCam_NEOFORGE_v2.2.9_mc1.21.1.jar",
+          "name": "CMDCam",
           "type": "ForgeMod",
           "artifact": {
             "size": 138134,
@@ -1076,7 +1076,7 @@
         },
         {
           "id": "catheris.mods:maf28d4f5a7a7c05a04e8:1",
-          "name": "collective-1.21.1-9.3.jar",
+          "name": "Collective",
           "type": "ForgeMod",
           "artifact": {
             "size": 1789726,
@@ -1087,7 +1087,7 @@
         },
         {
           "id": "catheris.mods:m890744fec81b3276f9a9:1",
-          "name": "colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+          "name": "Colorful Hearts",
           "type": "ForgeMod",
           "artifact": {
             "size": 156588,
@@ -1102,7 +1102,7 @@
         },
         {
           "id": "catheris.mods:m7a00a0cc20ee4b69a435:1",
-          "name": "combat_roll-neoforge-2.0.6+1.21.1.jar",
+          "name": "Combat Roll",
           "type": "ForgeMod",
           "artifact": {
             "size": 193381,
@@ -1113,7 +1113,7 @@
         },
         {
           "id": "catheris.mods:mf04b4845391ad0f74db1:1",
-          "name": "configured-neoforge-1.21.1-2.6.3.jar",
+          "name": "Configured",
           "type": "ForgeMod",
           "artifact": {
             "size": 428793,
@@ -1128,7 +1128,7 @@
         },
         {
           "id": "catheris.mods:m254b03db16170d203ce3:1",
-          "name": "connectedglass-1.1.14-neoforge-mc1.21.jar",
+          "name": "Connected Glass",
           "type": "ForgeMod",
           "artifact": {
             "size": 819976,
@@ -1139,7 +1139,7 @@
         },
         {
           "id": "catheris.mods:m34a25be4bf9f15caeb06:1",
-          "name": "connectivity-1.21.1-7.7.jar",
+          "name": "Connectivity Mod",
           "type": "ForgeMod",
           "artifact": {
             "size": 115891,
@@ -1150,7 +1150,7 @@
         },
         {
           "id": "catheris.mods:m5bf12b7d7d32179f543a:1",
-          "name": "connector-2.0.0-beta.17+1.21.1-full.jar",
+          "name": "Connector",
           "type": "ForgeMod",
           "artifact": {
             "size": 4573244,
@@ -1161,7 +1161,7 @@
         },
         {
           "id": "catheris.mods:ma4394e479854ba0d728d:1",
-          "name": "ConstructionWandsRevived-1.21.1-4.0.14-NeoForge.jar",
+          "name": "Construction Wands Revived",
           "type": "ForgeMod",
           "artifact": {
             "size": 498193,
@@ -1172,7 +1172,7 @@
         },
         {
           "id": "catheris.mods:mf61be4fcaf40f9842de9:1",
-          "name": "Controlling-neoforge-1.21.1-19.0.7.jar",
+          "name": "Controlling",
           "type": "ForgeMod",
           "artifact": {
             "size": 77540,
@@ -1183,7 +1183,7 @@
         },
         {
           "id": "catheris.mods:m4b2cc53988f960670e05:1",
-          "name": "copycats-3.0.11-mc.1.21.1-neoforge.jar",
+          "name": "Create: Copycats+",
           "type": "ForgeMod",
           "artifact": {
             "size": 1805121,
@@ -1194,7 +1194,7 @@
         },
         {
           "id": "catheris.mods:m2d1639ba32e4e99fa15b:1",
-          "name": "Corgilib-NeoForge-1.21.1-5.0.0.10.jar",
+          "name": "CorgiLib",
           "type": "ForgeMod",
           "artifact": {
             "size": 309788,
@@ -1205,7 +1205,7 @@
         },
         {
           "id": "catheris.mods:m18c7528c67e978e3977b:1",
-          "name": "corpse-neoforge-1.21.1-1.1.22.jar",
+          "name": "Corpse",
           "type": "ForgeMod",
           "artifact": {
             "size": 256780,
@@ -1216,7 +1216,7 @@
         },
         {
           "id": "catheris.mods:m4a0a9c2c16c53fc582de:1",
-          "name": "cosmeticarmorreworked-1.21.1-v1-neoforge.jar",
+          "name": "CosmeticArmorReworked",
           "type": "ForgeMod",
           "artifact": {
             "size": 92722,
@@ -1227,7 +1227,7 @@
         },
         {
           "id": "catheris.mods:mfb92e60b97cbd8c191cb:1",
-          "name": "CosmeticArmours-1.6.0.3-1.21.1-NeoForge.jar",
+          "name": "CosmeticArmours",
           "type": "ForgeMod",
           "artifact": {
             "size": 19173529,
@@ -1238,7 +1238,7 @@
         },
         {
           "id": "catheris.mods:m930507436020773a9019:1",
-          "name": "CozyHome-NeoForge-1.21.1-v1.1.1.jar",
+          "name": "Lucky's Cozy Home: Refurnished",
           "type": "ForgeMod",
           "artifact": {
             "size": 3570316,
@@ -1249,7 +1249,7 @@
         },
         {
           "id": "catheris.mods:m4f93401fa24e5a59ae5b:1",
-          "name": "create-1.21.1-6.0.10.jar",
+          "name": "Create",
           "type": "ForgeMod",
           "artifact": {
             "size": 19123767,
@@ -1260,7 +1260,7 @@
         },
         {
           "id": "catheris.mods:mabf6b0a241e5c3e93f1d:1",
-          "name": "create-confectionery1.21.1_v1.1.3b.jar",
+          "name": "Create Confectionery",
           "type": "ForgeMod",
           "artifact": {
             "size": 2127265,
@@ -1271,7 +1271,7 @@
         },
         {
           "id": "catheris.mods:m30d79ab6acef739eb840:1",
-          "name": "create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar",
+          "name": "Create Stuff & Additions",
           "type": "ForgeMod",
           "artifact": {
             "size": 1075620,
@@ -1282,7 +1282,7 @@
         },
         {
           "id": "catheris.mods:mcc1f8b60c5897ac44528:1",
-          "name": "createaddition-1.7.2.jar",
+          "name": "Create Crafts & Additions",
           "type": "ForgeMod",
           "artifact": {
             "size": 1772844,
@@ -1293,7 +1293,7 @@
         },
         {
           "id": "catheris.mods:m5de62260ffee4c1232c0:1",
-          "name": "createadvancedoptimization-1.7.jar",
+          "name": "Create: Advanced Optimization",
           "type": "ForgeMod",
           "artifact": {
             "size": 819071,
@@ -1304,7 +1304,7 @@
         },
         {
           "id": "catheris.mods:ma0ce7a157b447e18bc6c:1",
-          "name": "createthreadedtrains-neoforge-1.21.1-1.0.0.jar",
+          "name": "Create: Threaded Trains",
           "type": "ForgeMod",
           "artifact": {
             "size": 77249,
@@ -1315,7 +1315,7 @@
         },
         {
           "id": "catheris.mods:mbd792d1f79651f4b7bfa:1",
-          "name": "CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
+          "name": "CreativeCore",
           "type": "ForgeMod",
           "artifact": {
             "size": 1245678,
@@ -1326,7 +1326,7 @@
         },
         {
           "id": "catheris.mods:mc9e4e7b5885c07520c4b:1",
-          "name": "critical_strike-neoforge-1.0.4+1.21.1.jar",
+          "name": "Critical Strike",
           "type": "ForgeMod",
           "artifact": {
             "size": 133273,
@@ -1337,7 +1337,7 @@
         },
         {
           "id": "catheris.mods:m5ae6b6b8f421de9679eb:1",
-          "name": "crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
+          "name": "Critters and Companions",
           "type": "ForgeMod",
           "artifact": {
             "size": 2100021,
@@ -1348,7 +1348,7 @@
         },
         {
           "id": "catheris.mods:m1e474452554999845bdd:1",
-          "name": "croptopia-neoforge-1.21.1-4.2.4.jar",
+          "name": "Croptopia",
           "type": "ForgeMod",
           "artifact": {
             "size": 2220594,
@@ -1359,7 +1359,7 @@
         },
         {
           "id": "catheris.mods:mad0cf567ebb5cddde7cd:1",
-          "name": "croptopiadelight-2.0.0-1.21-1.21.1-neoforge.jar",
+          "name": "Croptopia Delight",
           "type": "ForgeMod",
           "artifact": {
             "size": 87488,
@@ -1370,7 +1370,7 @@
         },
         {
           "id": "catheris.mods:m88c37ec16600cfe718a0:1",
-          "name": "cryonicconfig-neoforge-1.0.0+mc1.21.11.jar",
+          "name": "Cryonic Config",
           "type": "ForgeMod",
           "artifact": {
             "size": 133851,
@@ -1381,7 +1381,7 @@
         },
         {
           "id": "catheris.mods:m0905fe5554926812ce79:1",
-          "name": "CSMP-Labirinto-1.0.0.jar",
+          "name": "CSMP Labirinto",
           "type": "ForgeMod",
           "artifact": {
             "size": 8866,
@@ -1392,7 +1392,7 @@
         },
         {
           "id": "catheris.mods:mf085536e555fb7b6caf9:1",
-          "name": "CSMP-S1-1.1.0.jar",
+          "name": "CSMP || S1",
           "type": "ForgeMod",
           "artifact": {
             "size": 20110724,
@@ -1403,7 +1403,7 @@
         },
         {
           "id": "catheris.mods:mc20136d29974dcaa83b4:1",
-          "name": "cupboard-1.21.1-4.4.jar",
+          "name": "Cupboard mod",
           "type": "ForgeMod",
           "artifact": {
             "size": 30530,
@@ -1414,7 +1414,7 @@
         },
         {
           "id": "catheris.mods:m1f32253ecb5ae67378f4:1",
-          "name": "curios-neoforge-9.6.1-1.21.1.jar",
+          "name": "Curios API",
           "type": "ForgeMod",
           "artifact": {
             "size": 411934,
@@ -1425,7 +1425,7 @@
         },
         {
           "id": "catheris.mods:m2e215d617528c3650910:1",
-          "name": "CustomPlayerModels-1.21-0.6.28a.jar",
+          "name": "Customizable Player Models",
           "type": "ForgeMod",
           "artifact": {
             "size": 2801488,
@@ -1436,7 +1436,7 @@
         },
         {
           "id": "catheris.mods:ma8f62280a228423fbf93:1",
-          "name": "databank-1.3.2.1.jar",
+          "name": "Databank",
           "type": "ForgeMod",
           "artifact": {
             "size": 538203,
@@ -1447,7 +1447,7 @@
         },
         {
           "id": "catheris.mods:mfd5c320c0fe81d0ec238:1",
-          "name": "Data_Anchor-neoforge-1.21.1-2.0.0.18.jar",
+          "name": "Data Anchor",
           "type": "ForgeMod",
           "artifact": {
             "size": 119264,
@@ -1458,7 +1458,7 @@
         },
         {
           "id": "catheris.mods:mdf29f7a5c349b67919da:1",
-          "name": "dd_curtains-neoforge-1.21.1-1.0.1.jar",
+          "name": "DD Curtains",
           "type": "ForgeMod",
           "artifact": {
             "size": 3323093,
@@ -1469,7 +1469,7 @@
         },
         {
           "id": "catheris.mods:mb4d3d3a0f2335b7448af:1",
-          "name": "dd_mosaic_glass-neoforge-1.21.1-1.0.1.jar",
+          "name": "DD Mosaic Glass",
           "type": "ForgeMod",
           "artifact": {
             "size": 326449,
@@ -1480,7 +1480,7 @@
         },
         {
           "id": "catheris.mods:me7b6db5e2a9271703e5a:1",
-          "name": "DecorativeBlocks-Reborn-neoforge-1.21.1-6.0.3.jar",
+          "name": "Decorative Blocks Reborn",
           "type": "ForgeMod",
           "artifact": {
             "size": 432989,
@@ -1491,7 +1491,7 @@
         },
         {
           "id": "catheris.mods:m91a0965938c4cc672593:1",
-          "name": "dietplus-neoforge-2.2.1-1.21.1.jar",
+          "name": "Diet+",
           "type": "ForgeMod",
           "artifact": {
             "size": 382142,
@@ -1502,7 +1502,7 @@
         },
         {
           "id": "catheris.mods:m382e30f11e7900c87ce8:1",
-          "name": "displaydelight-1.7.0.jar",
+          "name": "Display Delight",
           "type": "ForgeMod",
           "artifact": {
             "size": 1144367,
@@ -1513,7 +1513,7 @@
         },
         {
           "id": "catheris.mods:md2c014ab24c665c61137:1",
-          "name": "doomsday_decoration-neoforge-1.21.1-1.2.3.jar",
+          "name": "Doomsday Decoration RE",
           "type": "ForgeMod",
           "artifact": {
             "size": 6440503,
@@ -1524,7 +1524,7 @@
         },
         {
           "id": "catheris.mods:m516aa73fa4e358cfd2ee:1",
-          "name": "doomsday_functionality-neoforge-1.21.1-0.1.4.jar",
+          "name": "Doomsday Functionality",
           "type": "ForgeMod",
           "artifact": {
             "size": 389376,
@@ -1535,7 +1535,7 @@
         },
         {
           "id": "catheris.mods:m1c111e89b11f144a3134:1",
-          "name": "doubledoors-1.21.1-7.5.jar",
+          "name": "Double Doors",
           "type": "ForgeMod",
           "artifact": {
             "size": 71436,
@@ -1546,7 +1546,7 @@
         },
         {
           "id": "catheris.mods:mdb4d33a7bce875064740:1",
-          "name": "druids-neoforge-1.4+1.21.1.jar",
+          "name": "Druids (RPG Series Plus)",
           "type": "ForgeMod",
           "artifact": {
             "size": 450525,
@@ -1557,7 +1557,7 @@
         },
         {
           "id": "catheris.mods:ma85f1dff60620516cf0f:1",
-          "name": "dummmmmmy-1.21-2.1.2-neoforge.jar",
+          "name": "MmmMmmMmmMmm",
           "type": "ForgeMod",
           "artifact": {
             "size": 215883,
@@ -1568,7 +1568,7 @@
         },
         {
           "id": "catheris.mods:m50ef240323be703ba3a5:1",
-          "name": "DungeonsArise-1.21.1-2.1.68-release.jar",
+          "name": "When Dungeons Arise",
           "type": "ForgeMod",
           "artifact": {
             "size": 11842679,
@@ -1579,7 +1579,7 @@
         },
         {
           "id": "catheris.mods:mbd3650856c23dbe49ce4:1",
-          "name": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+          "name": "Dynamic FPS",
           "type": "ForgeMod",
           "artifact": {
             "size": 220193,
@@ -1590,7 +1590,7 @@
         },
         {
           "id": "catheris.mods:mbfd10a353dae4a71bf46:1",
-          "name": "dynamiclights-1.21.1.2NF.jar",
+          "name": "Dynamic Lights",
           "type": "ForgeMod",
           "artifact": {
             "size": 49110,
@@ -1601,7 +1601,7 @@
         },
         {
           "id": "catheris.mods:m184e50ed0ffa4661e83d:1",
-          "name": "Ecologics-NeoForge-1.21.1-2.3.12.jar",
+          "name": "Ecologics",
           "type": "ForgeMod",
           "artifact": {
             "size": 2186734,
@@ -1612,7 +1612,7 @@
         },
         {
           "id": "catheris.mods:m57e8423b02e18fbf4dc3:1",
-          "name": "elemental_wizards_rpg-neoforge-3.2.3-1.21.1.jar",
+          "name": "Elemental Wizards",
           "type": "ForgeMod",
           "artifact": {
             "size": 1388214,
@@ -1623,7 +1623,7 @@
         },
         {
           "id": "catheris.mods:mf073fb23562f9b440b17:1",
-          "name": "Emojiful-Neoforge-1.21-5.2.5-all.jar",
+          "name": "Emojiful",
           "type": "ForgeMod",
           "artifact": {
             "size": 261237,
@@ -1634,7 +1634,7 @@
         },
         {
           "id": "catheris.mods:m4b73981923c1f51409d0:1",
-          "name": "emotecraft-borrow-their-emote-1.0.2.1-1.21.1-neoforge.jar",
+          "name": "Emotecraft: Borrow Their Emote (EBTE)",
           "type": "ForgeMod",
           "artifact": {
             "size": 97698,
@@ -1645,7 +1645,7 @@
         },
         {
           "id": "catheris.mods:m2effc47e6ba4c95ab094:1",
-          "name": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+          "name": "Emotecraft",
           "type": "ForgeMod",
           "artifact": {
             "size": 861829,
@@ -1656,7 +1656,7 @@
         },
         {
           "id": "catheris.mods:m8c4e0e163912f39456cd:1",
-          "name": "enchdesc-neoforge-1.21.1-21.1.11.jar",
+          "name": "EnchantmentDescriptions",
           "type": "ForgeMod",
           "artifact": {
             "size": 82648,
@@ -1671,7 +1671,7 @@
         },
         {
           "id": "catheris.mods:m45464479755188b8de84:1",
-          "name": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
+          "name": "EntityCulling",
           "type": "ForgeMod",
           "artifact": {
             "size": 1526850,
@@ -1682,7 +1682,7 @@
         },
         {
           "id": "catheris.mods:ma34945ca273d2ac572ee:1",
-          "name": "entity_texture_features-7.2.11-1.21-neoforge.jar",
+          "name": "Entity Texture Features",
           "type": "ForgeMod",
           "artifact": {
             "size": 837144,
@@ -1693,7 +1693,7 @@
         },
         {
           "id": "catheris.mods:md712e990945ff8160aeb:1",
-          "name": "envelope-neoforge-1.21.1-0.8.2.jar",
+          "name": "Envelope",
           "type": "ForgeMod",
           "artifact": {
             "size": 2542119,
@@ -1704,7 +1704,7 @@
         },
         {
           "id": "catheris.mods:me2a898422d3f2de63687:1",
-          "name": "EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar",
+          "name": "EpheroLib",
           "type": "ForgeMod",
           "artifact": {
             "size": 746263,
@@ -1715,7 +1715,7 @@
         },
         {
           "id": "catheris.mods:mf96e9cea0a325a2d705e:1",
-          "name": "ExclusionsLib-1.1.0-NEO.jar",
+          "name": "Exclusions Lib",
           "type": "ForgeMod",
           "artifact": {
             "size": 94867,
@@ -1726,7 +1726,7 @@
         },
         {
           "id": "catheris.mods:mbb8e53223c3195d8fdc5:1",
-          "name": "faewulf_lib-neoforge-1.21.1-1.4.0.jar",
+          "name": "Faewulf's Lib",
           "type": "ForgeMod",
           "artifact": {
             "size": 329492,
@@ -1737,7 +1737,7 @@
         },
         {
           "id": "catheris.mods:m82a28ceb75a4cf3f9f9f:1",
-          "name": "fairylights-neoforge-1.21.1-1.3.1.jar",
+          "name": "Fairy Lights",
           "type": "ForgeMod",
           "artifact": {
             "size": 1942575,
@@ -1748,7 +1748,7 @@
         },
         {
           "id": "catheris.mods:m832baf2e350c7dab4df3:1",
-          "name": "fancytabsections-6.2.1-NEOFORGE-1.21.1.jar",
+          "name": "Fancy Tab Sections",
           "type": "ForgeMod",
           "artifact": {
             "size": 89474,
@@ -1759,7 +1759,7 @@
         },
         {
           "id": "catheris.mods:mb090a6797cc05e07732c:1",
-          "name": "fantasy-weapons-1.0-1.21.1-neoforge.jar",
+          "name": "Fantasy Weapons",
           "type": "ForgeMod",
           "artifact": {
             "size": 241315,
@@ -1770,7 +1770,7 @@
         },
         {
           "id": "catheris.mods:m23178598a12a9663958d:1",
-          "name": "FarmersDelight-1.21.1-1.3.4.jar",
+          "name": "Farmer's Delight",
           "type": "ForgeMod",
           "artifact": {
             "size": 3160490,
@@ -1781,7 +1781,7 @@
         },
         {
           "id": "catheris.mods:me9e81a58dc4ead88f794:1",
-          "name": "FastFurnace-1.21.1-9.0.1.jar",
+          "name": "FastFurnace",
           "type": "ForgeMod",
           "artifact": {
             "size": 4623,
@@ -1792,7 +1792,7 @@
         },
         {
           "id": "catheris.mods:mac6d0f40b5fb18a7caa9:1",
-          "name": "fastpaintings-1.21-1.3.2-neoforge.jar",
+          "name": "Fast Paintings",
           "type": "ForgeMod",
           "artifact": {
             "size": 156590,
@@ -1803,7 +1803,7 @@
         },
         {
           "id": "catheris.mods:m6a1a41fd6995c4ba4136:1",
-          "name": "FastSuite-1.21.1-6.0.7.jar",
+          "name": "Fast Suite",
           "type": "ForgeMod",
           "artifact": {
             "size": 28193,
@@ -1814,7 +1814,7 @@
         },
         {
           "id": "catheris.mods:m1182f8e7d63e673a4663:1",
-          "name": "ferritecore-7.0.3-neoforge.jar",
+          "name": "Ferrite Core",
           "type": "ForgeMod",
           "artifact": {
             "size": 121559,
@@ -1825,7 +1825,7 @@
         },
         {
           "id": "catheris.mods:mb4682e8d3efca72e8533:1",
-          "name": "forbidden_arcanus-1.21.1-2.6.2.jar",
+          "name": "Forbidden Arcanus",
           "type": "ForgeMod",
           "artifact": {
             "size": 3408442,
@@ -1836,7 +1836,7 @@
         },
         {
           "id": "catheris.mods:md4fe9185cb552f9bd929:1",
-          "name": "forcemaster_rpg-neoforge-3.2.1-1.21.1.jar",
+          "name": "Forcemaster",
           "type": "ForgeMod",
           "artifact": {
             "size": 677070,
@@ -1847,7 +1847,7 @@
         },
         {
           "id": "catheris.mods:mddd1d3fba801a664ddfa:1",
-          "name": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+          "name": "Forgified Fabric API",
           "type": "ForgeMod",
           "artifact": {
             "size": 5613208,
@@ -1858,7 +1858,7 @@
         },
         {
           "id": "catheris.mods:m71328691a2bcc6ae46b1:1",
-          "name": "framework-neoforge-1.21.1-0.13.11.jar",
+          "name": "Framework",
           "type": "ForgeMod",
           "artifact": {
             "size": 387334,
@@ -1869,7 +1869,7 @@
         },
         {
           "id": "catheris.mods:mdb10a4a5306bee04642c:1",
-          "name": "ftb-essentials-neoforge-2101.1.10.jar",
+          "name": "FTB Essentials",
           "type": "ForgeMod",
           "artifact": {
             "size": 217288,
@@ -1880,7 +1880,7 @@
         },
         {
           "id": "catheris.mods:m537d80058913615f19be:1",
-          "name": "ftb-library-neoforge-2101.1.41.jar",
+          "name": "FTB Library",
           "type": "ForgeMod",
           "artifact": {
             "size": 1709635,
@@ -1891,7 +1891,7 @@
         },
         {
           "id": "catheris.mods:m5c5c6fda1e3baccea7c1:1",
-          "name": "fusion-1.3.18-neoforge-mc1.21.1.jar",
+          "name": "Fusion",
           "type": "ForgeMod",
           "artifact": {
             "size": 950132,
@@ -1902,7 +1902,7 @@
         },
         {
           "id": "catheris.mods:m4c8f0291f6fff05143fa:1",
-          "name": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+          "name": "Fzzy Config",
           "type": "ForgeMod",
           "artifact": {
             "size": 2392720,
@@ -1913,7 +1913,7 @@
         },
         {
           "id": "catheris.mods:m848de356c400507ec55b:1",
-          "name": "geckolib-neoforge-1.21.1-4.9.6.jar",
+          "name": "GeckoLib 4",
           "type": "ForgeMod",
           "artifact": {
             "size": 639024,
@@ -1924,7 +1924,7 @@
         },
         {
           "id": "catheris.mods:m9fa323e8040670e568e5:1",
-          "name": "genshinstrument-neoforge-1.21.1-5.2.jar",
+          "name": "Genshin Instruments",
           "type": "ForgeMod",
           "artifact": {
             "size": 7111706,
@@ -1935,7 +1935,7 @@
         },
         {
           "id": "catheris.mods:m731e6f6bdaf34b57e1d2:1",
-          "name": "goblintraders-neoforge-1.21.1-1.11.2.jar",
+          "name": "Goblin Traders",
           "type": "ForgeMod",
           "artifact": {
             "size": 462245,
@@ -1946,7 +1946,7 @@
         },
         {
           "id": "catheris.mods:m8d70cba1f6858f2bb326:1",
-          "name": "graveyard-NEOFORGE-4.0.1+mc1.21.1.jar",
+          "name": "The Graveyard",
           "type": "ForgeMod",
           "artifact": {
             "size": 11033538,
@@ -1957,7 +1957,7 @@
         },
         {
           "id": "catheris.mods:mbc49d85a621c21bd7119:1",
-          "name": "Guard Ribbits-1.21.1-neoforge-2.0.0.jar",
+          "name": "Guard Ribbits",
           "type": "ForgeMod",
           "artifact": {
             "size": 51913,
@@ -1968,7 +1968,7 @@
         },
         {
           "id": "catheris.mods:me7b3772065bee2421e7f:1",
-          "name": "handcrafted-neoforge-1.21.1-4.0.3.jar",
+          "name": "Handcrafted",
           "type": "ForgeMod",
           "artifact": {
             "size": 7132842,
@@ -1979,7 +1979,7 @@
         },
         {
           "id": "catheris.mods:m5317e978bc6ad7d132d6:1",
-          "name": "hiddennames-1.21.0-1.0.6.jar",
+          "name": "Hidden Names",
           "type": "ForgeMod",
           "artifact": {
             "size": 48056,
@@ -1990,7 +1990,7 @@
         },
         {
           "id": "catheris.mods:m40fd4f3586db11e833c1:1",
-          "name": "IAS-9.0.8+1.21.1-neoforge.jar",
+          "name": "In-Game Account Switcher",
           "type": "ForgeMod",
           "artifact": {
             "size": 313465,
@@ -2005,7 +2005,7 @@
         },
         {
           "id": "catheris.mods:m0dae3df776c43842ddea:1",
-          "name": "Iceberg-1.21.1-neoforge-1.3.3.jar",
+          "name": "Iceberg",
           "type": "ForgeMod",
           "artifact": {
             "size": 212936,
@@ -2016,7 +2016,7 @@
         },
         {
           "id": "catheris.mods:mc32482edb0fda85138ce:1",
-          "name": "immersive_furniture-neoforge-0.5.0-1.21.1.jar",
+          "name": "Immersive Furniture",
           "type": "ForgeMod",
           "artifact": {
             "size": 1100382,
@@ -2027,7 +2027,7 @@
         },
         {
           "id": "catheris.mods:mb2fc7ef38fdb2cdc5dfc:1",
-          "name": "immersive_melodies-neoforge-0.8.6-1.21.1.jar",
+          "name": "Immersive Melodies",
           "type": "ForgeMod",
           "artifact": {
             "size": 5573555,
@@ -2038,7 +2038,7 @@
         },
         {
           "id": "catheris.mods:ma06c5c0503338c088380:1",
-          "name": "inv_view-4.2.2-neoforge-1.21.1.jar",
+          "name": "Inv View",
           "type": "ForgeMod",
           "artifact": {
             "size": 51147,
@@ -2049,7 +2049,7 @@
         },
         {
           "id": "catheris.mods:m36f69543ffb115ba69a2:1",
-          "name": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+          "name": "Iris",
           "type": "ForgeMod",
           "artifact": {
             "size": 2540723,
@@ -2064,7 +2064,7 @@
         },
         {
           "id": "catheris.mods:m531ee7df8180a42438b9:1",
-          "name": "ironfurnaces-neoforge-1.21.1-4.3.2.jar",
+          "name": "Iron Furnaces",
           "type": "ForgeMod",
           "artifact": {
             "size": 576866,
@@ -2075,7 +2075,7 @@
         },
         {
           "id": "catheris.mods:md2931e01e280a7f879cf:1",
-          "name": "Item-Obliterator-NeoForge-MC1.21.1-2.3.0.jar",
+          "name": "Item Obliterator",
           "type": "ForgeMod",
           "artifact": {
             "size": 24037,
@@ -2086,7 +2086,7 @@
         },
         {
           "id": "catheris.mods:m9c1dfd2c2575bccf9742:1",
-          "name": "Jade-1.21.1-NeoForge-15.10.6.jar",
+          "name": "Jade",
           "type": "ForgeMod",
           "artifact": {
             "size": 726853,
@@ -2097,7 +2097,7 @@
         },
         {
           "id": "catheris.mods:m4e94d5a4104d9cf594bc:1",
-          "name": "JadeAddons-1.21.1-NeoForge-6.1.2.jar",
+          "name": "Jade Addons",
           "type": "ForgeMod",
           "artifact": {
             "size": 82315,
@@ -2108,7 +2108,7 @@
         },
         {
           "id": "catheris.mods:m14a8d410fe7f5ba9c1c5:1",
-          "name": "jamlib-neoforge-1.3.6+1.21.1.jar",
+          "name": "JamLib",
           "type": "ForgeMod",
           "artifact": {
             "size": 188553,
@@ -2119,7 +2119,7 @@
         },
         {
           "id": "catheris.mods:mdb97f4d5e7d6b56bf4c9:1",
-          "name": "jei-1.21.1-neoforge-19.76.1.484.jar",
+          "name": "Just Enough Items",
           "type": "ForgeMod",
           "artifact": {
             "size": 7104181,
@@ -2130,7 +2130,7 @@
         },
         {
           "id": "catheris.mods:mae3a27b797c3709f2066:1",
-          "name": "jewelry-neoforge-2.5.1+1.21.1.jar",
+          "name": "Jewelry (RPG Series)",
           "type": "ForgeMod",
           "artifact": {
             "size": 628210,
@@ -2141,7 +2141,7 @@
         },
         {
           "id": "catheris.mods:ma85e1f54096cad8af6d3:1",
-          "name": "jinxedlib-neoforge-1.21.1-1.0.4.jar",
+          "name": "JinxedLib",
           "type": "ForgeMod",
           "artifact": {
             "size": 69628,
@@ -2152,7 +2152,7 @@
         },
         {
           "id": "catheris.mods:m0c09803e7bc681e660be:1",
-          "name": "JustEnoughResources-NeoForge-1.21.1-1.6.0.57.jar",
+          "name": "Just Enough Resources",
           "type": "ForgeMod",
           "artifact": {
             "size": 292338,
@@ -2163,7 +2163,7 @@
         },
         {
           "id": "catheris.mods:mb5008e70e6e37e32a4bd:1",
-          "name": "justzoom_neoforge_3.1.0_MC_1.21.1.jar",
+          "name": "Just Zoom",
           "type": "ForgeMod",
           "artifact": {
             "size": 168109,
@@ -2174,7 +2174,7 @@
         },
         {
           "id": "catheris.mods:mf83832e6d65abe0b418f:1",
-          "name": "kaleidoscopecookery-1.7.0-neoforge-mc1.21.1.jar",
+          "name": "Kaleidoscope Cookery",
           "type": "ForgeMod",
           "artifact": {
             "size": 3696498,
@@ -2185,7 +2185,7 @@
         },
         {
           "id": "catheris.mods:m302ca4e7b7dcbfe362cc:1",
-          "name": "kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
+          "name": "Kaleidoscope Tavern",
           "type": "ForgeMod",
           "artifact": {
             "size": 1708047,
@@ -2196,7 +2196,7 @@
         },
         {
           "id": "catheris.mods:m1c99a79a282989b6da35:1",
-          "name": "kaleidoscope_chinesefood-1.2.0-neoforge-1.21.1.jar",
+          "name": "Kaleidoscope ChineseFood",
           "type": "ForgeMod",
           "artifact": {
             "size": 5009895,
@@ -2207,7 +2207,7 @@
         },
         {
           "id": "catheris.mods:mafc7c223ef64b178db3d:1",
-          "name": "kaleidoscope_ImmersiveEating-neoforge1.21.1-1.5.6.jar",
+          "name": "Kaleidoscope: ImmersiveEating",
           "type": "ForgeMod",
           "artifact": {
             "size": 2737935,
@@ -2218,7 +2218,7 @@
         },
         {
           "id": "catheris.mods:m8298178c74f5c39a6260:1",
-          "name": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+          "name": "Konkrete",
           "type": "ForgeMod",
           "artifact": {
             "size": 618842,
@@ -2229,7 +2229,7 @@
         },
         {
           "id": "catheris.mods:m3cf21f02104ceca9a05a:1",
-          "name": "kotlinforforge-5.13.0-all.jar",
+          "name": "Kotlin for Forge",
           "type": "ForgeMod",
           "artifact": {
             "size": 7364729,
@@ -2240,7 +2240,7 @@
         },
         {
           "id": "catheris.mods:m04b5597575c104bdb755:1",
-          "name": "kubejs-neoforge-2101.7.2-build.381.jar",
+          "name": "KubeJS",
           "type": "ForgeMod",
           "artifact": {
             "size": 2295092,
@@ -2251,7 +2251,7 @@
         },
         {
           "id": "catheris.mods:m3cd21846fad9f4428396:1",
-          "name": "leaky-1.21-3.8.jar",
+          "name": "leaky mod",
           "type": "ForgeMod",
           "artifact": {
             "size": 40514,
@@ -2262,7 +2262,7 @@
         },
         {
           "id": "catheris.mods:mba2b9290ff860c35b672:1",
-          "name": "LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
+          "name": "Legendary Tooltips",
           "type": "ForgeMod",
           "artifact": {
             "size": 81808,
@@ -2277,7 +2277,7 @@
         },
         {
           "id": "catheris.mods:me9b3ca2bde76680767e3:1",
-          "name": "letsdo-API-forge-1.3.0-beta-release-forge.jar",
+          "name": "[Let's Do] API",
           "type": "ForgeMod",
           "artifact": {
             "size": 1373607,
@@ -2288,7 +2288,7 @@
         },
         {
           "id": "catheris.mods:md2b305ea019d9449042a:1",
-          "name": "letsdo-bakery-neoforge-2.1.12.jar",
+          "name": "[Let's Do] Bakery",
           "type": "ForgeMod",
           "artifact": {
             "size": 1087926,
@@ -2299,7 +2299,7 @@
         },
         {
           "id": "catheris.mods:m2c110eedf2a64c3df2dd:1",
-          "name": "letsdo-beachparty-neoforge-2.1.7.jar",
+          "name": "[Let's Do] Beachparty",
           "type": "ForgeMod",
           "artifact": {
             "size": 7843285,
@@ -2310,7 +2310,7 @@
         },
         {
           "id": "catheris.mods:m072c1018765f073574ad:1",
-          "name": "letsdo-brewery-neoforge-2.1.15.jar",
+          "name": "[Let's Do] Brewery",
           "type": "ForgeMod",
           "artifact": {
             "size": 1675265,
@@ -2321,7 +2321,7 @@
         },
         {
           "id": "catheris.mods:m404853bb98a29e6217e0:1",
-          "name": "letsdo-candlelight-neoforge-2.1.17.jar",
+          "name": "[Let's Do] Candlelight",
           "type": "ForgeMod",
           "artifact": {
             "size": 2499459,
@@ -2332,7 +2332,7 @@
         },
         {
           "id": "catheris.mods:mdf891725f0cb83b0a15d:1",
-          "name": "letsdo-farm_and_charm-neoforge-1.1.31.jar",
+          "name": "[Let's Do] Farm & Charm",
           "type": "ForgeMod",
           "artifact": {
             "size": 2881634,
@@ -2343,7 +2343,7 @@
         },
         {
           "id": "catheris.mods:m05f1ed6084884e64dae5:1",
-          "name": "letsdo-foundation-neoforge-1.1.1.jar",
+          "name": "[Let's Do] Foundation",
           "type": "ForgeMod",
           "artifact": {
             "size": 1018285,
@@ -2354,7 +2354,7 @@
         },
         {
           "id": "catheris.mods:m709288b2c24821fdd1c0:1",
-          "name": "letsdo-furniture-neoforge-1.1.11.jar",
+          "name": "[Let's Do] Furniture",
           "type": "ForgeMod",
           "artifact": {
             "size": 4096125,
@@ -2365,7 +2365,7 @@
         },
         {
           "id": "catheris.mods:m483f8ec7312439027fb4:1",
-          "name": "letsdo-herbalbrews-neoforge-1.1.4.jar",
+          "name": "[Let's Do] HerbalBrews",
           "type": "ForgeMod",
           "artifact": {
             "size": 760078,
@@ -2376,7 +2376,7 @@
         },
         {
           "id": "catheris.mods:md003fcaac96150d0366d:1",
-          "name": "letsdo-meadow-neoforge-1.4.12.jar",
+          "name": "[Let's Do] Meadow",
           "type": "ForgeMod",
           "artifact": {
             "size": 2300513,
@@ -2387,7 +2387,7 @@
         },
         {
           "id": "catheris.mods:mbacde4a07123e45e3bcb:1",
-          "name": "letsdo-wildernature-neoforge-1.1.9.jar",
+          "name": "[Let's Do] Wilder Nature",
           "type": "ForgeMod",
           "artifact": {
             "size": 3271028,
@@ -2398,7 +2398,7 @@
         },
         {
           "id": "catheris.mods:m9313a40ae1d108adaed1:1",
-          "name": "lexiconfig-neoforge-1.4.22-novel.jar",
+          "name": "Lexiconfig",
           "type": "ForgeMod",
           "artifact": {
             "size": 65318,
@@ -2409,7 +2409,7 @@
         },
         {
           "id": "catheris.mods:m3126aa0fa5d04a51001c:1",
-          "name": "libtooltips-4.0-NEOFORGE-1.21.1.jar",
+          "name": "wd's Tooltips Library",
           "type": "ForgeMod",
           "artifact": {
             "size": 99033,
@@ -2420,7 +2420,7 @@
         },
         {
           "id": "catheris.mods:m6578ff20d615c2fcc4da:1",
-          "name": "lionfishapi-3.1.jar",
+          "name": "lionfishapi",
           "type": "ForgeMod",
           "artifact": {
             "size": 91596,
@@ -2431,7 +2431,7 @@
         },
         {
           "id": "catheris.mods:m873444af90d711c25a0b:1",
-          "name": "lithostitched-1.8.1-neoforge-21.1.jar",
+          "name": "Lithostitched",
           "type": "ForgeMod",
           "artifact": {
             "size": 1023751,
@@ -2442,7 +2442,7 @@
         },
         {
           "id": "catheris.mods:m4405dfe09f67df4d0c0d:1",
-          "name": "lodestone-1.21.1-1.8.2.jar",
+          "name": "Lodestone",
           "type": "ForgeMod",
           "artifact": {
             "size": 818829,
@@ -2453,7 +2453,7 @@
         },
         {
           "id": "catheris.mods:me2803078644f0c07f460:1",
-          "name": "lootintegrations-1.21.1-4.9.jar",
+          "name": "Lootintegrations mod",
           "type": "ForgeMod",
           "artifact": {
             "size": 38186,
@@ -2464,7 +2464,7 @@
         },
         {
           "id": "catheris.mods:m45526f62fdeb6437193e:1",
-          "name": "lootintegrations_dungeonsenhanced-1.8.jar",
+          "name": "lootintegrations_dungeonsenhanced mod",
           "type": "ForgeMod",
           "artifact": {
             "size": 5756,
@@ -2475,7 +2475,7 @@
         },
         {
           "id": "catheris.mods:m195224ef08fe99fafaef:1",
-          "name": "lootr-neoforge-1.21.1-1.11.38.127.jar",
+          "name": "Lootr",
           "type": "ForgeMod",
           "artifact": {
             "size": 1075929,
@@ -2486,7 +2486,7 @@
         },
         {
           "id": "catheris.mods:m23114c4ca21cecd3873b:1",
-          "name": "luminax-1.3.1_neoforge_1.21.1.jar",
+          "name": "Luminax",
           "type": "ForgeMod",
           "artifact": {
             "size": 704672,
@@ -2497,7 +2497,7 @@
         },
         {
           "id": "catheris.mods:me389d412a31f2f5771f5:1",
-          "name": "L_Ender's Cataclysm 1.21.1-3.33.jar",
+          "name": "L_Ender's Cataclysm 1.21.1",
           "type": "ForgeMod",
           "artifact": {
             "size": 73375667,
@@ -2508,7 +2508,7 @@
         },
         {
           "id": "catheris.mods:med132f1e827823043f48:1",
-          "name": "maxhealthfix-neoforge-1.21.1-21.1.4.jar",
+          "name": "MaxHealthFix",
           "type": "ForgeMod",
           "artifact": {
             "size": 20034,
@@ -2519,7 +2519,7 @@
         },
         {
           "id": "catheris.mods:md3cff6c67e64f7178186:1",
-          "name": "mcw-doors-1.1.5-mc1.21.1neoforge.jar",
+          "name": "Macaw's Doors",
           "type": "ForgeMod",
           "artifact": {
             "size": 1190404,
@@ -2530,7 +2530,7 @@
         },
         {
           "id": "catheris.mods:mcd536b2ba18a79aaebcd:1",
-          "name": "mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
+          "name": "Macaw's Furniture",
           "type": "ForgeMod",
           "artifact": {
             "size": 2080436,
@@ -2541,7 +2541,7 @@
         },
         {
           "id": "catheris.mods:me00e87c26ecc49d2995c:1",
-          "name": "mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar",
+          "name": "Macaw's Fences and Walls",
           "type": "ForgeMod",
           "artifact": {
             "size": 673871,
@@ -2552,7 +2552,7 @@
         },
         {
           "id": "catheris.mods:mbcadf6a30f9962732f7a:1",
-          "name": "mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+          "name": "Macaw's Windows",
           "type": "ForgeMod",
           "artifact": {
             "size": 1261268,
@@ -2563,7 +2563,7 @@
         },
         {
           "id": "catheris.mods:mf329a8574bdf8fa57531:1",
-          "name": "mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar",
+          "name": "Macaw's Trapdoors",
           "type": "ForgeMod",
           "artifact": {
             "size": 572870,
@@ -2574,7 +2574,7 @@
         },
         {
           "id": "catheris.mods:m9b62719a5098c558c3f6:1",
-          "name": "melody_neoforge_1.0.10_MC_1.21.jar",
+          "name": "Melody",
           "type": "ForgeMod",
           "artifact": {
             "size": 36096,
@@ -2585,7 +2585,7 @@
         },
         {
           "id": "catheris.mods:m919ada95a9db6a208a30:1",
-          "name": "mezz_config-1.21.1-neoforge-0.7.5-standalone.jar",
+          "name": "Mezz Config",
           "type": "ForgeMod",
           "artifact": {
             "size": 347842,
@@ -2596,7 +2596,7 @@
         },
         {
           "id": "catheris.mods:me52e89900fd1129bc9f2:1",
-          "name": "midnightlib-neoforge-1.10.1-1.21.1.jar",
+          "name": "MidnightLib",
           "type": "ForgeMod",
           "artifact": {
             "size": 65542,
@@ -2607,7 +2607,7 @@
         },
         {
           "id": "catheris.mods:mbf49b3725d718b8b3b5c:1",
-          "name": "MOAdecor ART 1.21.1.B.jar",
+          "name": "MOA: ART",
           "type": "ForgeMod",
           "artifact": {
             "size": 1150376,
@@ -2618,7 +2618,7 @@
         },
         {
           "id": "catheris.mods:m917ad047e5cd49a86643:1",
-          "name": "MOAdecor BATH 1.21.1.C.jar",
+          "name": "MOA: BATH",
           "type": "ForgeMod",
           "artifact": {
             "size": 1208329,
@@ -2629,7 +2629,7 @@
         },
         {
           "id": "catheris.mods:m2dfbd37764f0ad2adaf7:1",
-          "name": "MOAdecor COOKERY 1.21.1.B.jar",
+          "name": "MOA: COOKERY",
           "type": "ForgeMod",
           "artifact": {
             "size": 1585487,
@@ -2640,7 +2640,7 @@
         },
         {
           "id": "catheris.mods:md635bcb3dd59f27d4001:1",
-          "name": "MOAdecor ELECTRONICS 1.21.1.A.jar",
+          "name": "MOA: ELECTRONICS",
           "type": "ForgeMod",
           "artifact": {
             "size": 1126146,
@@ -2651,7 +2651,7 @@
         },
         {
           "id": "catheris.mods:me37b2cab3edc925a2745:1",
-          "name": "MOAdecor Garden 1.21.1.A.jar",
+          "name": "moa_garden",
           "type": "ForgeMod",
           "artifact": {
             "size": 1493543,
@@ -2662,7 +2662,7 @@
         },
         {
           "id": "catheris.mods:m4766f3615e61891a76df:1",
-          "name": "MOAdecor HOLIDAYS 1.21.1.A.jar",
+          "name": "MOA: HOLIDAYS",
           "type": "ForgeMod",
           "artifact": {
             "size": 1243370,
@@ -2673,7 +2673,7 @@
         },
         {
           "id": "catheris.mods:mc1e59baf32975c22cd8a:1",
-          "name": "MOAdecor LIGHTS 1.21.1.A.jar",
+          "name": "MOA_LIGHTS",
           "type": "ForgeMod",
           "artifact": {
             "size": 1023749,
@@ -2684,7 +2684,7 @@
         },
         {
           "id": "catheris.mods:m61ad33cafe683472abe8:1",
-          "name": "MOAdecor SCIENCE 1.21.1.A.jar",
+          "name": "MOA: SCIENCE",
           "type": "ForgeMod",
           "artifact": {
             "size": 1107518,
@@ -2695,7 +2695,7 @@
         },
         {
           "id": "catheris.mods:mbc1839d7e9b6b103060c:1",
-          "name": "MOAdecor TOYS 1.21.1.A.jar",
+          "name": "MOA: TOYS",
           "type": "ForgeMod",
           "artifact": {
             "size": 1348683,
@@ -2706,7 +2706,7 @@
         },
         {
           "id": "catheris.mods:m9a43d6a775d0775d5b18:1",
-          "name": "modernfix-neoforge-5.28.0-mc1.21.1.jar",
+          "name": "ModernFix",
           "type": "ForgeMod",
           "artifact": {
             "size": 643128,
@@ -2717,7 +2717,7 @@
         },
         {
           "id": "catheris.mods:m2bfb58c34abff0c339f1:1",
-          "name": "modonomicon-1.21.1-neoforge-1.123.4.jar",
+          "name": "Modonomicon",
           "type": "ForgeMod",
           "artifact": {
             "size": 2434121,
@@ -2728,7 +2728,7 @@
         },
         {
           "id": "catheris.mods:ma3ad0c6a382c254c59ed:1",
-          "name": "monolib-neoforge-1.21.1-4.1.2.jar",
+          "name": "MonoLib",
           "type": "ForgeMod",
           "artifact": {
             "size": 190083,
@@ -2739,7 +2739,7 @@
         },
         {
           "id": "catheris.mods:m2d70cdf4b4d56b1db018:1",
-          "name": "moonlight-1.21.1-3.9.6-neoforge.jar",
+          "name": "Moonlight Lib",
           "type": "ForgeMod",
           "artifact": {
             "size": 2394413,
@@ -2750,7 +2750,7 @@
         },
         {
           "id": "catheris.mods:m76edab57241a8ef01e42:1",
-          "name": "more_relics-neoforge-1.4.0+1.21.1.jar",
+          "name": "More Relics",
           "type": "ForgeMod",
           "artifact": {
             "size": 558389,
@@ -2761,7 +2761,7 @@
         },
         {
           "id": "catheris.mods:md0464cbf7538ae9e346d:1",
-          "name": "MossyLib-2.2.0-1.21.1-neoforge.jar",
+          "name": "MossyLib",
           "type": "ForgeMod",
           "artifact": {
             "size": 230541,
@@ -2772,7 +2772,7 @@
         },
         {
           "id": "catheris.mods:ma3b09c311d01aaf74e52:1",
-          "name": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+          "name": "Mouse Tweaks",
           "type": "ForgeMod",
           "artifact": {
             "size": 73938,
@@ -2783,7 +2783,7 @@
         },
         {
           "id": "catheris.mods:mb979d86549be7880e4b3:1",
-          "name": "mrpg-lib-neoforge-2.8.4-1.21.1.jar",
+          "name": "More RPG Library",
           "type": "ForgeMod",
           "artifact": {
             "size": 2477840,
@@ -2794,7 +2794,7 @@
         },
         {
           "id": "catheris.mods:m1d12a539fb457310c667:1",
-          "name": "mrpgc_skill_tree-neoforge-1.3.1+1.21.1.jar",
+          "name": "More RPG Classes - Skill Tree",
           "type": "ForgeMod",
           "artifact": {
             "size": 1598924,
@@ -2805,7 +2805,7 @@
         },
         {
           "id": "catheris.mods:ma5c48d8f9e37ed4a04f7:1",
-          "name": "multibeds-neoforge-1.21.1-1.0.jar",
+          "name": "MultiBeds",
           "type": "ForgeMod",
           "artifact": {
             "size": 1098333,
@@ -2816,7 +2816,7 @@
         },
         {
           "id": "catheris.mods:ma96b82e5e078a72293a2:1",
-          "name": "naturalist-2.0.7-neoforge-1.21.1.jar",
+          "name": "Naturalist",
           "type": "ForgeMod",
           "artifact": {
             "size": 11347884,
@@ -2827,7 +2827,7 @@
         },
         {
           "id": "catheris.mods:mab8ca2f4d17e77f3af40:1",
-          "name": "NaturesAura-41.10.jar",
+          "name": "NaturesAura",
           "type": "ForgeMod",
           "artifact": {
             "size": 1553371,
@@ -2838,7 +2838,7 @@
         },
         {
           "id": "catheris.mods:mdaae5ab4c87bee636933:1",
-          "name": "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
+          "name": "Nature's Compass",
           "type": "ForgeMod",
           "artifact": {
             "size": 224657,
@@ -2849,7 +2849,7 @@
         },
         {
           "id": "catheris.mods:m930ef660a3831c632108:1",
-          "name": "Necronomicon-NeoForge-1.6.0+1.21.jar",
+          "name": "Necronomicon",
           "type": "ForgeMod",
           "artifact": {
             "size": 29865,
@@ -2860,7 +2860,7 @@
         },
         {
           "id": "catheris.mods:m1db64f8ceb22cc943617:1",
-          "name": "nenus_pop_plushies-2.11.4-neoforge-1.21.1.jar",
+          "name": "Nenu's POP Plushies",
           "type": "ForgeMod",
           "artifact": {
             "size": 3465736,
@@ -2871,7 +2871,7 @@
         },
         {
           "id": "catheris.mods:m2dcf1cf272d9ef051288:1",
-          "name": "neoforge-dungeonsdelight-1.21.1-1.5.2.jar",
+          "name": "Dungeon's Delight",
           "type": "ForgeMod",
           "artifact": {
             "size": 7079620,
@@ -2882,7 +2882,7 @@
         },
         {
           "id": "catheris.mods:mf1fabb11d011d51c4435:1",
-          "name": "neoforge-runiclib-1.21.1-5.0.7.jar",
+          "name": "RunicLib",
           "type": "ForgeMod",
           "artifact": {
             "size": 175793,
@@ -2893,7 +2893,7 @@
         },
         {
           "id": "catheris.mods:ma3f2cd8226855d689273:1",
-          "name": "nerb-neoforge-0.6.2.1-1.21.1.jar",
+          "name": "Not Enough Recipe Book",
           "type": "ForgeMod",
           "artifact": {
             "size": 50018,
@@ -2904,7 +2904,7 @@
         },
         {
           "id": "catheris.mods:m97cc92f5b4aee8a8d932:1",
-          "name": "OctoLib-NEOFORGE-0.6.3.3-1.21.jar",
+          "name": "OctoLib",
           "type": "ForgeMod",
           "artifact": {
             "size": 546125,
@@ -2915,7 +2915,7 @@
         },
         {
           "id": "catheris.mods:m7f7ac44e5fed56412069:1",
-          "name": "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
+          "name": "oωo",
           "type": "ForgeMod",
           "artifact": {
             "size": 1223197,
@@ -2926,7 +2926,7 @@
         },
         {
           "id": "catheris.mods:m233cd4e9bd1153951124:1",
-          "name": "paladins-neoforge-3.1.3+1.21.1.jar",
+          "name": "Paladins & Priests (RPG Series)",
           "type": "ForgeMod",
           "artifact": {
             "size": 3115770,
@@ -2937,7 +2937,7 @@
         },
         {
           "id": "catheris.mods:m6a77df2227fdd6766b33:1",
-          "name": "Paraglider-neoforge-21.1.5.jar",
+          "name": "Paraglider",
           "type": "ForgeMod",
           "artifact": {
             "size": 658184,
@@ -2948,7 +2948,7 @@
         },
         {
           "id": "catheris.mods:m09ccc8ea91b0f30b53d1:1",
-          "name": "ParticleEffects-2.0.1-1.21.1-neoforge.jar",
+          "name": "Particle Effects",
           "type": "ForgeMod",
           "artifact": {
             "size": 336889,
@@ -2959,7 +2959,7 @@
         },
         {
           "id": "catheris.mods:mfa6f67acbe3e9961d4ba:1",
-          "name": "particle_core-0.3.3+1.21+neoforge.jar",
+          "name": "Particle Core",
           "type": "ForgeMod",
           "artifact": {
             "size": 138375,
@@ -2970,7 +2970,7 @@
         },
         {
           "id": "catheris.mods:mefd6754e37fd4e7667bf:1",
-          "name": "Pastel-1.1.5.5.jar",
+          "name": "Pastel",
           "type": "ForgeMod",
           "artifact": {
             "size": 95561784,
@@ -2981,7 +2981,7 @@
         },
         {
           "id": "catheris.mods:m5cef8fc57829ea19f658:1",
-          "name": "Patchouli-1.21.1-93-NEOFORGE.jar",
+          "name": "Patchouli",
           "type": "ForgeMod",
           "artifact": {
             "size": 646777,
@@ -2992,7 +2992,7 @@
         },
         {
           "id": "catheris.mods:me0fcac281a9bbd51633c:1",
-          "name": "Pehkui-3.8.3+1.21-neoforge.jar",
+          "name": "Pehkui",
           "type": "ForgeMod",
           "artifact": {
             "size": 507568,
@@ -3003,7 +3003,7 @@
         },
         {
           "id": "catheris.mods:m82912b8896174d500b83:1",
-          "name": "piggyback-neoforge-1.21.1-1.1.1.jar",
+          "name": "Piggyback",
           "type": "ForgeMod",
           "artifact": {
             "size": 342949,
@@ -3014,7 +3014,7 @@
         },
         {
           "id": "catheris.mods:m0d821f04abf8785c7687:1",
-          "name": "Placebo-1.21.1-9.9.4.jar",
+          "name": "Placebo",
           "type": "ForgeMod",
           "artifact": {
             "size": 326063,
@@ -3025,7 +3025,7 @@
         },
         {
           "id": "catheris.mods:m178fe452ea3f09fd9003:1",
-          "name": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+          "name": "Player Animator",
           "type": "ForgeMod",
           "artifact": {
             "size": 203149,
@@ -3036,7 +3036,7 @@
         },
         {
           "id": "catheris.mods:m3dab2c03c81f0726f060:1",
-          "name": "PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+          "name": "PlayerRevive",
           "type": "ForgeMod",
           "artifact": {
             "size": 5307904,
@@ -3047,7 +3047,7 @@
         },
         {
           "id": "catheris.mods:m469652a05677ecaa289f:1",
-          "name": "plushie_buddies-1.0.2-neofroge-1.21.1.jar",
+          "name": "Plushie Buddies",
           "type": "ForgeMod",
           "artifact": {
             "size": 470004,
@@ -3058,7 +3058,7 @@
         },
         {
           "id": "catheris.mods:m16a2c18f9b8d47ea893f:1",
-          "name": "polymorph-neoforge-1.1.0+1.21.1.jar",
+          "name": "Polymorph",
           "type": "ForgeMod",
           "artifact": {
             "size": 174972,
@@ -3069,7 +3069,7 @@
         },
         {
           "id": "catheris.mods:m229434b0aedf7f0e7b59:1",
-          "name": "prickle-neoforge-1.21.1-21.1.11.jar",
+          "name": "PrickleMC",
           "type": "ForgeMod",
           "artifact": {
             "size": 84812,
@@ -3080,7 +3080,7 @@
         },
         {
           "id": "catheris.mods:m64478bc7b07a259b60e4:1",
-          "name": "Prism-1.21.1-neoforge-1.0.11.jar",
+          "name": "Prism",
           "type": "ForgeMod",
           "artifact": {
             "size": 62031,
@@ -3091,7 +3091,7 @@
         },
         {
           "id": "catheris.mods:mceaa4c172c80da479409:1",
-          "name": "puffish_skills-0.19.2-1.21-neoforge.jar",
+          "name": "Pufferfish's Skills",
           "type": "ForgeMod",
           "artifact": {
             "size": 652840,
@@ -3102,7 +3102,7 @@
         },
         {
           "id": "catheris.mods:maa7d110225d7d911380e:1",
-          "name": "Quark-4.1-490.jar",
+          "name": "Quark",
           "type": "ForgeMod",
           "artifact": {
             "size": 13843829,
@@ -3113,7 +3113,7 @@
         },
         {
           "id": "catheris.mods:m2e3a951a64f61b9db144:1",
-          "name": "ranged_weapon_api-neoforge-3.0.0+1.21.1.jar",
+          "name": "RangedWeaponAPI",
           "type": "ForgeMod",
           "artifact": {
             "size": 163099,
@@ -3124,7 +3124,7 @@
         },
         {
           "id": "catheris.mods:m607b7e042972dcc383cb:1",
-          "name": "rechiseled-1.3.0-neoforge-mc1.21.jar",
+          "name": "Rechiseled",
           "type": "ForgeMod",
           "artifact": {
             "size": 13882705,
@@ -3135,7 +3135,7 @@
         },
         {
           "id": "catheris.mods:m0f249ff22843aeff5024:1",
-          "name": "redecorate-1.1.0_neoforge-1.21.1.jar",
+          "name": "Redecorate",
           "type": "ForgeMod",
           "artifact": {
             "size": 2876929,
@@ -3146,7 +3146,7 @@
         },
         {
           "id": "catheris.mods:m5b0a174a9fed016b8224:1",
-          "name": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+          "name": "MrCrayfish's Furniture Mod: Refurbished",
           "type": "ForgeMod",
           "artifact": {
             "size": 7133477,
@@ -3157,7 +3157,7 @@
         },
         {
           "id": "catheris.mods:m3fb5fdc2c6c1dd6a4229:1",
-          "name": "reggadium-neoforge-1.21.1-1.3-beta.jar",
+          "name": "Reggadium",
           "type": "ForgeMod",
           "artifact": {
             "size": 1221335,
@@ -3168,7 +3168,7 @@
         },
         {
           "id": "catheris.mods:m80cdd42b7eadecb16d26:1",
-          "name": "regions-unexplored-0.6.3-neoforge-21.1.jar",
+          "name": "Regions Unexplored",
           "type": "ForgeMod",
           "artifact": {
             "size": 6641783,
@@ -3179,7 +3179,7 @@
         },
         {
           "id": "catheris.mods:m605d865beeea8ef61634:1",
-          "name": "relics-neoforge-1.4.0+1.21.1.jar",
+          "name": "Relics (RPG Series)",
           "type": "ForgeMod",
           "artifact": {
             "size": 2183371,
@@ -3190,7 +3190,7 @@
         },
         {
           "id": "catheris.mods:m065bbf9b23d0d34caeca:1",
-          "name": "resourcefullib-neoforge-1.21-3.0.12.jar",
+          "name": "Resourceful Lib",
           "type": "ForgeMod",
           "artifact": {
             "size": 484332,
@@ -3201,7 +3201,7 @@
         },
         {
           "id": "catheris.mods:md7ff9baa45af2f5b6c44:1",
-          "name": "rhino-2101.2.7-build.85.jar",
+          "name": "Rhino",
           "type": "ForgeMod",
           "artifact": {
             "size": 882075,
@@ -3212,7 +3212,7 @@
         },
         {
           "id": "catheris.mods:m5b6840447142a80d10ef:1",
-          "name": "Ribbits-1.21.1-NeoForge-4.1.6.jar",
+          "name": "Ribbits",
           "type": "ForgeMod",
           "artifact": {
             "size": 2215572,
@@ -3223,7 +3223,7 @@
         },
         {
           "id": "catheris.mods:m746768dc024d56835261:1",
-          "name": "rightclickharvest-neoforge-4.7.2-1.21.1.jar",
+          "name": "Right Click Harvest",
           "type": "ForgeMod",
           "artifact": {
             "size": 288106,
@@ -3234,7 +3234,7 @@
         },
         {
           "id": "catheris.mods:m1d1542525bd9a27059de:1",
-          "name": "RitualSMP-0.4.3.jar",
+          "name": "Ritual SMP",
           "type": "ForgeMod",
           "artifact": {
             "size": 32335,
@@ -3245,7 +3245,7 @@
         },
         {
           "id": "catheris.mods:m6a9a10d812573960566c:1",
-          "name": "rogues-neoforge-3.1.3+1.21.1.jar",
+          "name": "Rogues & Warriors (RPG Series)",
           "type": "ForgeMod",
           "artifact": {
             "size": 1751945,
@@ -3256,7 +3256,7 @@
         },
         {
           "id": "catheris.mods:mfa65bef076cadeec18f4:1",
-          "name": "runes-neoforge-1.3.2+1.21.1.jar",
+          "name": "Runes",
           "type": "ForgeMod",
           "artifact": {
             "size": 329875,
@@ -3267,7 +3267,7 @@
         },
         {
           "id": "catheris.mods:m2560927543f851399f43:1",
-          "name": "samurai-rpg-1.0.7.jar",
+          "name": "Samurai RPG Class",
           "type": "ForgeMod",
           "artifact": {
             "size": 1428083,
@@ -3278,7 +3278,7 @@
         },
         {
           "id": "catheris.mods:mda4ac4f731058b9532df:1",
-          "name": "scholar-neoforge-1.21.1-1.2.11.jar",
+          "name": "Scholar",
           "type": "ForgeMod",
           "artifact": {
             "size": 927710,
@@ -3289,7 +3289,7 @@
         },
         {
           "id": "catheris.mods:mcc5e68465d491e246919:1",
-          "name": "Searchables-neoforge-1.21.1-1.0.2.jar",
+          "name": "Searchables",
           "type": "ForgeMod",
           "artifact": {
             "size": 77326,
@@ -3300,7 +3300,7 @@
         },
         {
           "id": "catheris.mods:m4eeb2df91c2c5de48a71:1",
-          "name": "shetiphiancore-neoforge-1.21.1-1.1.jar",
+          "name": "ShetiPhianCore",
           "type": "ForgeMod",
           "artifact": {
             "size": 478719,
@@ -3311,7 +3311,7 @@
         },
         {
           "id": "catheris.mods:m560af8e56ee4a31089b6:1",
-          "name": "shield_api-neoforge-2.2.0.jar",
+          "name": "ShieldAPI",
           "type": "ForgeMod",
           "artifact": {
             "size": 45428,
@@ -3322,7 +3322,7 @@
         },
         {
           "id": "catheris.mods:m82232a5b820815df0f2c:1",
-          "name": "simplehats-neoforge-1.21.1-0.4.1.jar",
+          "name": "SimpleHats",
           "type": "ForgeMod",
           "artifact": {
             "size": 1407624,
@@ -3333,7 +3333,7 @@
         },
         {
           "id": "catheris.mods:md5e26591c8ed82fae6d4:1",
-          "name": "simpleradio-neoforge-1.21.1-4.6.7.10.jar",
+          "name": "Simple Radio",
           "type": "ForgeMod",
           "artifact": {
             "size": 1055815,
@@ -3344,7 +3344,7 @@
         },
         {
           "id": "catheris.mods:med940c7fb431abcbc383:1",
-          "name": "simple_weather-1.0.13-hotfix.jar",
+          "name": "Simple Weather",
           "type": "ForgeMod",
           "artifact": {
             "size": 82792,
@@ -3355,7 +3355,7 @@
         },
         {
           "id": "catheris.mods:m248467edb2dfc52d4491:1",
-          "name": "skill_tree-neoforge-1.6.1+1.21.1.jar",
+          "name": "Skill Tree (RPG Series)",
           "type": "ForgeMod",
           "artifact": {
             "size": 2964225,
@@ -3366,7 +3366,7 @@
         },
         {
           "id": "catheris.mods:mc46c92a584a59dc2f177:1",
-          "name": "smoothchunk-1.21-4.4.jar",
+          "name": "Smoothchunk mod",
           "type": "ForgeMod",
           "artifact": {
             "size": 15747,
@@ -3377,7 +3377,7 @@
         },
         {
           "id": "catheris.mods:m26164c3fc2e78cab2b7e:1",
-          "name": "smoothmovement-1.21.1-3.3.jar",
+          "name": "smoothmovement mod",
           "type": "ForgeMod",
           "artifact": {
             "size": 46569,
@@ -3388,7 +3388,7 @@
         },
         {
           "id": "catheris.mods:mfd54d38d4c378db07ba7:1",
-          "name": "sodium-neoforge-0.8.15-mc1.21.1.jar",
+          "name": "Sodium",
           "type": "ForgeMod",
           "artifact": {
             "size": 1298426,
@@ -3399,7 +3399,7 @@
         },
         {
           "id": "catheris.mods:md1618bc0ef7b1831ff43:1",
-          "name": "sodium_dynamic_lights-2.0.2-1.21.1-neoforge.jar",
+          "name": "Sodium Dynamic Lights",
           "type": "ForgeMod",
           "artifact": {
             "size": 510446,
@@ -3414,7 +3414,7 @@
         },
         {
           "id": "catheris.mods:mc806a3b5366cefbb1ee3:1",
-          "name": "sodium_options_api-2.0.0-1.21.1-neoforge.jar",
+          "name": "Sodium Options API",
           "type": "ForgeMod",
           "artifact": {
             "size": 404846,
@@ -3425,7 +3425,7 @@
         },
         {
           "id": "catheris.mods:m4cde1c62d7892cf7ac58:1",
-          "name": "sodium_options_mod_compat-2.0.0-1.21.1-neoforge.jar",
+          "name": "Sodium Options Mod Compat",
           "type": "ForgeMod",
           "artifact": {
             "size": 180141,
@@ -3436,7 +3436,7 @@
         },
         {
           "id": "catheris.mods:m30c1808bb9ae3476c88a:1",
-          "name": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+          "name": "Sophisticated Backpacks",
           "type": "ForgeMod",
           "artifact": {
             "size": 1377347,
@@ -3447,7 +3447,7 @@
         },
         {
           "id": "catheris.mods:mbcde0ac28229c80288b0:1",
-          "name": "sophisticatedcore-1.21.1-1.5.51.2541.jar",
+          "name": "Sophisticated Core",
           "type": "ForgeMod",
           "artifact": {
             "size": 1888178,
@@ -3458,7 +3458,7 @@
         },
         {
           "id": "catheris.mods:m292bd3d8561b377e6dde:1",
-          "name": "sophisticatedstorage-1.21.1-1.6.30.2280.jar",
+          "name": "Sophisticated Storage",
           "type": "ForgeMod",
           "artifact": {
             "size": 2120769,
@@ -3469,7 +3469,7 @@
         },
         {
           "id": "catheris.mods:m3c0c96b35f5733eab09b:1",
-          "name": "spell_engine-neoforge-1.10.9+1.21.1.jar",
+          "name": "Spell Engine",
           "type": "ForgeMod",
           "artifact": {
             "size": 4629624,
@@ -3480,7 +3480,7 @@
         },
         {
           "id": "catheris.mods:m6620b9e3971935db53a7:1",
-          "name": "spell_power-neoforge-1.6.0+1.21.1.jar",
+          "name": "Spell Power Attribute",
           "type": "ForgeMod",
           "artifact": {
             "size": 222955,
@@ -3491,7 +3491,7 @@
         },
         {
           "id": "catheris.mods:m6182f5f74432af481476:1",
-          "name": "starcatcher-5.4-NEOFORGE-1.21.1.jar",
+          "name": "Starcatcher",
           "type": "ForgeMod",
           "artifact": {
             "size": 6279169,
@@ -3502,7 +3502,7 @@
         },
         {
           "id": "catheris.mods:m23401f5609032ac96e8c:1",
-          "name": "starcatcher_delight-4.0-NEOFORGE-1.21.1.jar",
+          "name": "Starcatcher's Delight",
           "type": "ForgeMod",
           "artifact": {
             "size": 943331,
@@ -3513,7 +3513,7 @@
         },
         {
           "id": "catheris.mods:mcd18a8b21e14190c621d:1",
-          "name": "structure_pool_api-neoforge-1.2.1+1.21.1.jar",
+          "name": "Structure Pool API",
           "type": "ForgeMod",
           "artifact": {
             "size": 140459,
@@ -3524,7 +3524,7 @@
         },
         {
           "id": "catheris.mods:ma5c3e323f9e651a24b6f:1",
-          "name": "structurify-neoforge-2.0.43+mc1.21.1.jar",
+          "name": "Structurify",
           "type": "ForgeMod",
           "artifact": {
             "size": 530369,
@@ -3535,7 +3535,7 @@
         },
         {
           "id": "catheris.mods:mbe00603743899987b0ee:1",
-          "name": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+          "name": "SuperMartijn642's Config Library",
           "type": "ForgeMod",
           "artifact": {
             "size": 207514,
@@ -3546,7 +3546,7 @@
         },
         {
           "id": "catheris.mods:md8af2d18b5aad07205b6:1",
-          "name": "supermartijn642corelib-1.1.29-neoforge-mc1.21.jar",
+          "name": "SuperMartijn642's Core Lib",
           "type": "ForgeMod",
           "artifact": {
             "size": 595411,
@@ -3557,7 +3557,7 @@
         },
         {
           "id": "catheris.mods:mee9931e370a754983123:1",
-          "name": "supplementaries-1.21.1-4.1.8-neoforge.jar",
+          "name": "Supplementaries",
           "type": "ForgeMod",
           "artifact": {
             "size": 13948218,
@@ -3568,7 +3568,7 @@
         },
         {
           "id": "catheris.mods:m76184bd24519bf2c6ed9:1",
-          "name": "sushigocrafting-1.21-0.6.7.jar",
+          "name": "Sushi Go Crafting",
           "type": "ForgeMod",
           "artifact": {
             "size": 725161,
@@ -3579,7 +3579,7 @@
         },
         {
           "id": "catheris.mods:mbde4a7f798c86e6bded5:1",
-          "name": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+          "name": "TerraBlender",
           "type": "ForgeMod",
           "artifact": {
             "size": 120364,
@@ -3590,7 +3590,7 @@
         },
         {
           "id": "catheris.mods:mfc0d25b4674e5705c90d:1",
-          "name": "titanium-1.21-4.0.56.jar",
+          "name": "Titanium",
           "type": "ForgeMod",
           "artifact": {
             "size": 613233,
@@ -3601,7 +3601,7 @@
         },
         {
           "id": "catheris.mods:m8e4fd0df166f9b3d3da4:1",
-          "name": "ToastControl-1.21.1-9.0.1.jar",
+          "name": "Toast Control",
           "type": "ForgeMod",
           "artifact": {
             "size": 21079,
@@ -3612,7 +3612,7 @@
         },
         {
           "id": "catheris.mods:mc0bad0cec221a3bf5feb:1",
-          "name": "toms_storage-1.21-2.4.2.jar",
+          "name": "Tom's Simple Storage Mod",
           "type": "ForgeMod",
           "artifact": {
             "size": 856803,
@@ -3623,7 +3623,7 @@
         },
         {
           "id": "catheris.mods:mdb049df1929d37489859:1",
-          "name": "torchmaster-neoforge-1.21.1-21.1.13.jar",
+          "name": "Torchmaster",
           "type": "ForgeMod",
           "artifact": {
             "size": 161205,
@@ -3634,7 +3634,7 @@
         },
         {
           "id": "catheris.mods:m0720d209cc57102e83ed:1",
-          "name": "trashcans-1.1.3-neoforge-mc1.21.jar",
+          "name": "Trash Cans",
           "type": "ForgeMod",
           "artifact": {
             "size": 173358,
@@ -3645,7 +3645,7 @@
         },
         {
           "id": "catheris.mods:mb5e169e46430b1b43743:1",
-          "name": "trashslot-neoforge-1.21.1-21.1.11.jar",
+          "name": "TrashSlot",
           "type": "ForgeMod",
           "artifact": {
             "size": 77535,
@@ -3656,7 +3656,7 @@
         },
         {
           "id": "catheris.mods:md78ad79a4cbd15d0c3ca:1",
-          "name": "txnilib-2.1.0-1.21.1-neoforge.jar",
+          "name": "TxniLib",
           "type": "ForgeMod",
           "artifact": {
             "size": 718922,
@@ -3667,7 +3667,7 @@
         },
         {
           "id": "catheris.mods:m06de94e558600a499351:1",
-          "name": "unlocked_typing-merged-1.21.1-3.0.1.jar",
+          "name": "Unlocked Typing",
           "type": "ForgeMod",
           "artifact": {
             "size": 331453,
@@ -3678,7 +3678,7 @@
         },
         {
           "id": "catheris.mods:mebfbd099671cd7a94b35:1",
-          "name": "valhelsia_core-neoforge-1.21.1-1.1.6.jar",
+          "name": "Valhelsia Core",
           "type": "ForgeMod",
           "artifact": {
             "size": 180813,
@@ -3689,7 +3689,7 @@
         },
         {
           "id": "catheris.mods:mc3af324ff96360b57707:1",
-          "name": "Vanishmod-1.21.1-1.1.21.jar",
+          "name": "Vanishmod",
           "type": "ForgeMod",
           "artifact": {
             "size": 75408,
@@ -3700,7 +3700,7 @@
         },
         {
           "id": "catheris.mods:md9ae0b7eed8af04e7236:1",
-          "name": "via_romana-2.2.3+1.21.1-neoforge.jar",
+          "name": "Via Romana",
           "type": "ForgeMod",
           "artifact": {
             "size": 1252710,
@@ -3711,7 +3711,7 @@
         },
         {
           "id": "catheris.mods:m11712defd2b3f6b56a4a:1",
-          "name": "villagertradingplus-neoforge-mc1.21.1-1.1.1.jar",
+          "name": "VillagersTradingPlus",
           "type": "ForgeMod",
           "artifact": {
             "size": 269697,
@@ -3722,7 +3722,7 @@
         },
         {
           "id": "catheris.mods:m1557d1b6552fb5f2cae0:1",
-          "name": "voicechat-neoforge-1.21.1-2.6.22.jar",
+          "name": "Simple Voice Chat",
           "type": "ForgeMod",
           "artifact": {
             "size": 4918442,
@@ -3733,7 +3733,7 @@
         },
         {
           "id": "catheris.mods:m2c9e7f8bb76b8307e5bf:1",
-          "name": "waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar",
+          "name": "WaterFrames",
           "type": "ForgeMod",
           "artifact": {
             "size": 256825,
@@ -3744,7 +3744,7 @@
         },
         {
           "id": "catheris.mods:m8479730d7440d8ea5037:1",
-          "name": "watermedia-2.1.37.jar",
+          "name": "WaterMedia",
           "type": "ForgeMod",
           "artifact": {
             "size": 37046674,
@@ -3755,7 +3755,7 @@
         },
         {
           "id": "catheris.mods:m5ed2b36c78c519f4e939:1",
-          "name": "watermedia_youtube_plugin-2.1.2.jar",
+          "name": "WaterMedia YT Plugin",
           "type": "ForgeMod",
           "artifact": {
             "size": 3830072,
@@ -3766,7 +3766,7 @@
         },
         {
           "id": "catheris.mods:ma34ae4abaf9ec99f6833:1",
-          "name": "watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
+          "name": "WaterVision",
           "type": "ForgeMod",
           "artifact": {
             "size": 78233,
@@ -3777,7 +3777,7 @@
         },
         {
           "id": "catheris.mods:m8ade428b5d27d99a7b85:1",
-          "name": "waystones-neoforge-1.21.1-21.1.48.jar",
+          "name": "Waystones",
           "type": "ForgeMod",
           "artifact": {
             "size": 1254655,
@@ -3788,7 +3788,7 @@
         },
         {
           "id": "catheris.mods:m6001fcb71515a9dd1b83:1",
-          "name": "witcher-class-mod-neoforge-3.2.2-1.21.1.jar",
+          "name": "Witcher",
           "type": "ForgeMod",
           "artifact": {
             "size": 1697961,
@@ -3799,7 +3799,7 @@
         },
         {
           "id": "catheris.mods:m6317dff09d78a1fa2055:1",
-          "name": "wizards-neoforge-3.1.3+1.21.1.jar",
+          "name": "Wizards (RPG Series)",
           "type": "ForgeMod",
           "artifact": {
             "size": 4519814,
@@ -3810,7 +3810,7 @@
         },
         {
           "id": "catheris.mods:mb0b56c2b194949a25754:1",
-          "name": "worldedit-mod-7.3.8.jar",
+          "name": "WorldEdit",
           "type": "ForgeMod",
           "artifact": {
             "size": 6222854,
@@ -3821,7 +3821,7 @@
         },
         {
           "id": "catheris.mods:m87a8bcd4cecc91467e8a:1",
-          "name": "xercapaint-neoforge-1.21.1-2.0.1.jar",
+          "name": "Joy of Painting",
           "type": "ForgeMod",
           "artifact": {
             "size": 438395,
@@ -3832,7 +3832,7 @@
         },
         {
           "id": "catheris.mods:mab1adec5d5d2adcc2b42:1",
-          "name": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+          "name": "YetAnotherConfigLib",
           "type": "ForgeMod",
           "artifact": {
             "size": 1118651,
@@ -3843,7 +3843,7 @@
         },
         {
           "id": "catheris.mods:m3b3f6eca2beabc501a70:1",
-          "name": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+          "name": "YUNG's API",
           "type": "ForgeMod",
           "artifact": {
             "size": 413763,
@@ -3854,7 +3854,7 @@
         },
         {
           "id": "catheris.mods:m7e50cbb1a5ec93e3aed8:1",
-          "name": "Zeta-1.1-41.jar",
+          "name": "Zeta",
           "type": "ForgeMod",
           "artifact": {
             "size": 763764,
@@ -3865,7 +3865,7 @@
         },
         {
           "id": "catheris.mods:m895951a87e6e4ae6a4dc:1",
-          "name": "[1.21.1] SecurityCraft v1.10.2.1.jar",
+          "name": "SecurityCraft",
           "type": "ForgeMod",
           "artifact": {
             "size": 5193371,
@@ -3876,7 +3876,7 @@
         },
         {
           "id": "catheris.mods:ma168176d5ca332366531:1",
-          "name": "livinghorizons-neoforge-1.12.0-1.21.1.jar",
+          "name": "Living Horizons",
           "type": "ForgeMod",
           "artifact": {
             "size": 13628173,
@@ -3891,7 +3891,7 @@
         },
         {
           "id": "catheris.mods:mcf9926d9fe6a27e4144f:1",
-          "name": "cirrus-neoforge-1.21.1-1.4.2.jar",
+          "name": "Cirrus",
           "type": "ForgeMod",
           "artifact": {
             "size": 6486468,
@@ -3906,7 +3906,7 @@
         },
         {
           "id": "catheris.mods:m9af263218bd7fe41dcbb:1",
-          "name": "CSMP_Balao-1.21.1-1.0.17.jar",
+          "name": "CSMP Balão",
           "type": "ForgeMod",
           "artifact": {
             "size": 649862,
@@ -3917,7 +3917,7 @@
         },
         {
           "id": "catheris.mods:m461880bedbffd3abc96c:1",
-          "name": "csmp-profissoes-0.9.21.jar",
+          "name": "CSMP Profissões",
           "type": "ForgeMod",
           "artifact": {
             "size": 437840,
@@ -3929,7 +3929,7 @@
         {
           "id": "catheris.mods:m750f24dacc3e0f7114b7:1",
           "type": "ForgeMod",
-          "name": "diegesis-neoforge-1.21.1-1.0.0-beta.27.jar",
+          "name": "Diegesis",
           "artifact": {
             "size": 2086886,
             "MD5": "71981a86fbf9ad4a1b821bfdbfc9327c",
@@ -3940,7 +3940,7 @@
         {
           "id": "catheris.mods:m2423b3f58d882a3385da:1",
           "type": "ForgeMod",
-          "name": "handson_delight-neoforge-1.21.1-1.10.0.jar",
+          "name": "Hand's On Delight",
           "artifact": {
             "size": 2200304,
             "MD5": "71ccc20314a2d8e8f168dfa4f7e1b88c",
@@ -3951,7 +3951,7 @@
         {
           "id": "catheris.mods:m3cea6b9705e28942852b:1",
           "type": "ForgeMod",
-          "name": "handson_letsdo-neoforge-1.21.1-1.3.4.jar",
+          "name": "Hand's On Let's Do",
           "artifact": {
             "size": 1302637,
             "MD5": "6e613bc94dfb1418ed0d6c1e90fe4307",
@@ -3961,7 +3961,7 @@
         },
         {
           "id": "catheris.mods:m83d0ecdb91dfda1e14dd:1",
-          "name": "journeymap-neoforge-1.21.1-6.0.11.jar",
+          "name": "JourneyMap",
           "type": "ForgeMod",
           "artifact": {
             "size": 4343288,
@@ -3972,7 +3972,7 @@
         },
         {
           "id": "catheris.mods:m2fe7b9c16ae2938a7704:1",
-          "name": "TreeChop-1.21.1-neoforge-0.19.3.jar",
+          "name": "TreeChop",
           "type": "ForgeMod",
           "artifact": {
             "size": 517750,
@@ -3983,7 +3983,7 @@
         },
         {
           "id": "catheris.mods:mfb453176ceae3535eecd:1",
-          "name": "aeronauticscompat-1.1.3.jar",
+          "name": "Aeronautics Compat",
           "type": "ForgeMod",
           "artifact": {
             "size": 43764,
@@ -3994,7 +3994,7 @@
         },
         {
           "id": "catheris.mods:m2803c985e1b93f4c9db1:1",
-          "name": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+          "name": "Create: Aeronautics",
           "type": "ForgeMod",
           "artifact": {
             "size": 33133981,
@@ -4005,7 +4005,7 @@
         },
         {
           "id": "catheris.mods:m9526f6772c19916ec985:1",
-          "name": "sable-neoforge-1.21.1-2.0.7.jar",
+          "name": "Sable",
           "type": "ForgeMod",
           "artifact": {
             "size": 13035732,
@@ -4016,7 +4016,7 @@
         },
         {
           "id": "catheris.mods:m9a847aaeea9e967d591a:1",
-          "name": "BetterThirdPerson-neoforge-1.9.0.jar",
+          "name": "Better Third Person",
           "type": "ForgeMod",
           "artifact": {
             "size": 60941,
@@ -4031,7 +4031,7 @@
         },
         {
           "id": "catheris.mods:m0cad99290627f515d4b0:1",
-          "name": "carryon-neoforge-1.21.1-2.2.8.jar",
+          "name": "Carry On",
           "type": "ForgeMod",
           "artifact": {
             "size": 370879,
@@ -4042,7 +4042,7 @@
         },
         {
           "id": "catheris.mods:me948ce1aeda679ff9227:1",
-          "name": "create_connected-1.3.4-mc1.21.1.jar",
+          "name": "Create: Connected",
           "type": "ForgeMod",
           "artifact": {
             "size": 6806594,
