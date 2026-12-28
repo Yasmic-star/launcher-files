@@ -3917,13 +3917,13 @@
         },
         {
           "id": "catheris.mods:m461880bedbffd3abc96c:1",
-          "name": "csmp-profissoes-0.9.19.jar",
+          "name": "csmp-profissoes-0.9.21.jar",
           "type": "ForgeMod",
           "artifact": {
-            "size": 437273,
-            "MD5": "9f7e730fb5cbbb1cda3f1a2743ea2b67",
-            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/csmp-profissoes-0.9.19.jar",
-            "path": "csmp-profissoes-0.9.19.jar"
+            "size": 437840,
+            "MD5": "58153337cd14485c5d25b6177bda6ff1",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/csmp-profissoes-0.9.21.jar",
+            "path": "csmp-profissoes-0.9.21.jar"
           }
         },
         {
@@ -4027,6 +4027,28 @@
           "required": {
             "def": false,
             "value": false
+          }
+        },
+        {
+          "id": "catheris.mods:m0cad99290627f515d4b0:1",
+          "name": "carryon-neoforge-1.21.1-2.2.8.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 370879,
+            "MD5": "1d39be8f9672c1948fc0658eab218bc3",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/carryon-neoforge-1.21.1-2.2.8.jar",
+            "path": "carryon-neoforge-1.21.1-2.2.8.jar"
+          }
+        },
+        {
+          "id": "catheris.mods:me948ce1aeda679ff9227:1",
+          "name": "create_connected-1.3.4-mc1.21.1.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 6806594,
+            "MD5": "cc79fe1d48ba5730373ccd689adccf3e",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/create_connected-1.3.4-mc1.21.1.jar",
+            "path": "create_connected-1.3.4-mc1.21.1.jar"
           }
         }
       ],
