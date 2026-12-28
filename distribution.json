@@ -3906,24 +3906,24 @@
         },
         {
           "id": "catheris.mods:m9af263218bd7fe41dcbb:1",
-          "name": "CSMP_Balao-1.21.1-1.0.16.jar",
+          "name": "CSMP_Balao-1.21.1-1.0.17.jar",
           "type": "ForgeMod",
           "artifact": {
-            "size": 649835,
-            "MD5": "f12f54862e9c23a75cf7698284deb2a0",
-            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/CSMP_Balao-1.21.1-1.0.16.jar",
-            "path": "CSMP_Balao-1.21.1-1.0.16.jar"
+            "size": 649862,
+            "MD5": "198df547a13b8bb07dce2100ad5b7e4e",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/CSMP_Balao-1.21.1-1.0.17.jar",
+            "path": "CSMP_Balao-1.21.1-1.0.17.jar"
           }
         },
         {
           "id": "catheris.mods:m461880bedbffd3abc96c:1",
-          "name": "csmp-profissoes-0.9.9.jar",
+          "name": "csmp-profissoes-0.9.18.jar",
           "type": "ForgeMod",
           "artifact": {
-            "size": 398419,
-            "MD5": "5039e989a9c60b916402e835201a6ddd",
-            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/csmp-profissoes-0.9.9.jar",
-            "path": "csmp-profissoes-0.9.9.jar"
+            "size": 437788,
+            "MD5": "1435040a30dd371b303432edd35f9a96",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/csmp-profissoes-0.9.18.jar",
+            "path": "csmp-profissoes-0.9.18.jar"
           }
         },
         {
@@ -4012,6 +4012,21 @@
             "MD5": "baee832f1cf430271720720c82db249b",
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/sable-neoforge-1.21.1-2.0.7.jar",
             "path": "sable-neoforge-1.21.1-2.0.7.jar"
+          }
+        },
+        {
+          "id": "catheris.mods:m9a847aaeea9e967d591a:1",
+          "name": "BetterThirdPerson-neoforge-1.9.0.jar",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 60941,
+            "MD5": "cb6470da1b6bbe6880fcf721aa87e0e1",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/BetterThirdPerson-neoforge-1.9.0.jar",
+            "path": "BetterThirdPerson-neoforge-1.9.0.jar"
+          },
+          "required": {
+            "def": false,
+            "value": false
           }
         }
       ],
