@@ -3920,10 +3920,10 @@
           "name": "CSMP Profissões",
           "type": "ForgeMod",
           "artifact": {
-            "size": 438886,
-            "MD5": "4167038fe706968fadfada7152219e58",
-            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/csmp-profissoes-0.9.23.jar",
-            "path": "csmp-profissoes-0.9.23.jar"
+            "size": 439894,
+            "MD5": "078bfb8e98a654d237cf94f4b4ba62a6",
+            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/csmp-profissoes-0.9.26.jar",
+            "path": "csmp-profissoes-0.9.26.jar"
           }
         },
         {
@@ -4027,17 +4027,6 @@
           "required": {
             "def": false,
             "value": false
-          }
-        },
-        {
-          "id": "catheris.mods:m0cad99290627f515d4b0:1",
-          "name": "Carry On",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 370879,
-            "MD5": "1d39be8f9672c1948fc0658eab218bc3",
-            "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/mods/carryon-neoforge-1.21.1-2.2.8.jar",
-            "path": "carryon-neoforge-1.21.1-2.2.8.jar"
           }
         },
         {
