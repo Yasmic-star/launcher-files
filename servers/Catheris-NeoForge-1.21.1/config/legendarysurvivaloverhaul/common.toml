@@ -10,7 +10,7 @@
 	#   HARD - Temperature and Thirst can kill the player.
 	# Any other value will default to HARD.
 	#Allowed Values: PEACEFUL, EASY, NORMAL, HARD
-	"Temperature Difficulty Mode" = "HARD"
+	"Temperature Difficulty Mode" = "NORMAL"
 
 	[core.advanced]
 		# How often player temperature, thirst, body damage and health is regularly synced between the client and server, in ticks.
@@ -24,7 +24,7 @@
 	#Allowed Values: FULL, HORIZONTAL, NONE
 	"Compass Info Mode" = "FULL"
 	# If enabled, use on a filled map will show destination coordinates.
-	"Show Coordinate On Filled Map" = true
+	"Show Coordinate On Filled Map" = false
 	# If enabled, information like position and direction will be hidden from the debug screen (F3).
 	"Hide Info From Debug" = true
 
@@ -33,12 +33,12 @@
 	# Food exhausted every 10 ticks. Increase the base minecraft food exhaustion.
 	# Default: 0.05
 	# Range: 0.0 ~ 1000.0
-	"Base Food Exhaustion" = 0.0
+	"Base Food Exhaustion" = 0.05
 	# Food exhausted every 10 ticks while sprinting in addition to the sprinting minecraft food exhaustion.
 	# Default: 0.1
 	# Range: 0.0 ~ 1000.0
-	"Sprinting Food Exhaustion" = 0.0
+	"Sprinting Food Exhaustion" = 0.1
 	# Food exhausted on every attack in addition to the minecraft attack food exhaustion.
 	# Default: 0.1
 	# Range: 0.0 ~ 1000.0
-	"On Attack Food Exhaustion" = 0.0
+	"On Attack Food Exhaustion" = 0.1

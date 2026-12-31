@@ -1,7 +1,7 @@
 # Temperature options for the Serene Seasons integration.
 [serene-seasons]
 	# If Serene Seasons is installed, whether the seasons have an effect on the player's temperature.
-	"Serene Seasons Enabled" = false
+	"Serene Seasons Enabled" = true
 	# If the tropical seasons are disabled, the normal summer-autumn-winter-spring seasons are applied.
 	# If disabled, dry and wet seasons are applied for hot biomes.
 	"Tropical Seasons Enabled" = false
@@ -9,7 +9,7 @@
 	"Season Cards Enabled" = false
 	# If default season is enabled, when serene season defines no season effect in a biome, the normal season temperature will be applied.
 	# If disabled, when serene season defines no season effects, no season temperature will be applied.
-	"Default Season Enabled" = false
+	"Default Season Enabled" = true
 
 	# Temperature modifiers per season in temperate biomes. The value is reached at the middle of the sub season, and smoothly transition from one to another.
 	[serene-seasons.temperate]
@@ -86,7 +86,7 @@
 # Temperature options for the Ecliptic Seasons integration.
 [ecliptic-seasons]
 	# If Ecliptic Seasons is installed, whether the seasons have an effect on the player's temperature.
-	"Ecliptic Seasons Enabled" = false
+	"Ecliptic Seasons Enabled" = true
 
 	# Temperature modifiers per season. Each season is subdivided in 6 sub seasons. The value is reached at the middle of the sub season, and smoothly transition from one to another.
 	[ecliptic-seasons.temperature]

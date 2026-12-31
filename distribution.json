@@ -4067,8 +4067,8 @@
           "name": "body_damage.toml",
           "type": "File",
           "artifact": {
-            "size": 6081,
-            "MD5": "9c13bed44b1ac4422e3ac6b7cabb8fed",
+            "size": 5923,
+            "MD5": "7c916d5e03041940095e0197832042c3",
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/config/legendarysurvivaloverhaul/body_damage.toml",
             "path": "config/legendarysurvivaloverhaul/body_damage.toml"
           }
@@ -4078,8 +4078,8 @@
           "name": "client.toml",
           "type": "File",
           "artifact": {
-            "size": 5414,
-            "MD5": "e18d1cc65b4affb63a4ba664afedfaf9",
+            "size": 5285,
+            "MD5": "97f6e47e45ab34d1e5bec1aab4ec053f",
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/config/legendarysurvivaloverhaul/client.toml",
             "path": "config/legendarysurvivaloverhaul/client.toml"
           }
@@ -4089,8 +4089,8 @@
           "name": "common.toml",
           "type": "File",
           "artifact": {
-            "size": 2019,
-            "MD5": "cd5c6d2c0da57e1b64c2e08e23049221",
+            "size": 1979,
+            "MD5": "446d1d78f73c896432050ec65b98fda8",
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/config/legendarysurvivaloverhaul/common.toml",
             "path": "config/legendarysurvivaloverhaul/common.toml"
           }
@@ -4100,8 +4100,8 @@
           "name": "health.toml",
           "type": "File",
           "artifact": {
-            "size": 3084,
-            "MD5": "8f012a60af80456607eca5ffb1caf5a4",
+            "size": 3023,
+            "MD5": "5f45f683eb3a2cf1ded7c13aa4db2554",
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/config/legendarysurvivaloverhaul/health.toml",
             "path": "config/legendarysurvivaloverhaul/health.toml"
           }
@@ -4111,8 +4111,8 @@
           "name": "seasons.toml",
           "type": "File",
           "artifact": {
-            "size": 3510,
-            "MD5": "53d1c301944e558631660aab948014f0",
+            "size": 3411,
+            "MD5": "e7d1d8bb09246f6bde8c67a2843cdbb5",
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/config/legendarysurvivaloverhaul/seasons.toml",
             "path": "config/legendarysurvivaloverhaul/seasons.toml"
           }
@@ -4122,8 +4122,8 @@
           "name": "temperature.toml",
           "type": "File",
           "artifact": {
-            "size": 18333,
-            "MD5": "df2b2ad7b9abae9bdfa16be307e595e2",
+            "size": 17960,
+            "MD5": "3acc159ba5c5df53ddfb6128dc959fcd",
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/config/legendarysurvivaloverhaul/temperature.toml",
             "path": "config/legendarysurvivaloverhaul/temperature.toml"
           }
@@ -4133,8 +4133,8 @@
           "name": "thirst.toml",
           "type": "File",
           "artifact": {
-            "size": 3860,
-            "MD5": "a736900753249266b5fd4d6bf0ce6c78",
+            "size": 3755,
+            "MD5": "ed1acafaf551352bfdca2c30d44eeb0f",
             "url": "https://raw.githubusercontent.com/Yasmic-star/launcher-files/neoforge-1.21.1/servers/Catheris-NeoForge-1.21.1/config/legendarysurvivaloverhaul/thirst.toml",
             "path": "config/legendarysurvivaloverhaul/thirst.toml"
           }

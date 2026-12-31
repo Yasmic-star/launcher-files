@@ -39,7 +39,7 @@
 [canteen]
 	# If enabled, the player can water himself by using the canteen while crouching.
 	# This will increase the player wetness and remove fire.
-	"Self Watering Canteen Enabled" = false
+	"Self Watering Canteen Enabled" = true
 	# If Self Watering Canteen and Wetness are enabled, defines how much wetness is added to the player.
 	# Set this value to 0 to have no wetness added. By default, the maximum wetness is 400.
 	# Default: 400
